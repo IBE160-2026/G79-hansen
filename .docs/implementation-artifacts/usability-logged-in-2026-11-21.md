@@ -58,8 +58,9 @@ Første parallelle kjørings returtekst gikk tapt i verktøyvisningen; suitene
 ble derfor kjørt på nytt med lagret stdout/stderr. Tallene ovenfor gjelder
 de lagrede, vellykkede kjøringene og teller ikke første forsøk dobbelt.
 
-Faktisk opplesning med skjermleser i innlogget arbeidsområde og faktisk
-nettleserzoom gjenstår. Tidligere [Narrator-kontroll](screen-reader-check-2026-11-19.md)
+Studenten valgte21.11 å utelate skjermleseropplesning i innlogget arbeidsområde.
+Den er uprøvd og ikke lenger en planlagt test. Faktisk nettleserzoom gjenstår.
+Tidligere [Narrator-kontroll](screen-reader-check-2026-11-19.md)
 gjaldt demoen. Ingen ny fysisk mobiltest, full tilgjengelighetsrevisjon eller
 ny direkte kontroll av databaseisolasjon er utført her. Ingen feil som krevde
 kodeendring ble funnet innenfor denne testens omfang.

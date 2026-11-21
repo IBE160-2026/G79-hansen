@@ -869,6 +869,8 @@ tilstandene. Ingen ekte modell-/e-postkall eller endring av appkode.
 
 **Avgrensning:** ARIA/fokus og CSS-zoom dokumenteres som automatisert evidens.
 Faktisk opplesning i innlogget app og nettleserzoom er fortsatt uprøvd.
+Studenten besluttet deretter «vi dropper skjermleseropplesning»; innlogget
+opplesning er dermed bevisst utelatt fra videre testing.
 Se [resultatnotatet](../.docs/implementation-artifacts/usability-logged-in-2026-11-21.md).
 
 **Studentens egen refleksjon:** Ikke innhentet. Rapportutkastet er urørt.

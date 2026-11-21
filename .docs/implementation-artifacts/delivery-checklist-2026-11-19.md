@@ -139,8 +139,8 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
    er brukerbekreftet21.11. [Ny lokal brukskontroll](usability-logged-in-2026-11-21.md)
    bestod54 kontrollpunkter, inkludert tastaturretting av feil, fokus,
    bibliotek og smal/forstørret CSS-layout med syntetiske tjenester.
-   Faktisk skjermleseropplesning i innlogget arbeidsområde og nettleserzoom
-   gjenstår. Gjenbruk eksisterende
+   Studenten valgte21.11 å utelate innlogget skjermleseropplesning;
+   den er uprøvd, ikke en ventende test. Nettleserzoom gjenstår. Gjenbruk eksisterende
    innholds-/tilgangsevidens; kjør bare nye tester for faktiske hull/endringer.
    [Kort live-gjennomgang](live-walkthrough-2026-11-19.md) er klargjort;
    innlogget tomtilstand, kildevisning med tre syntetiske avsnitt, én ekte
@@ -166,7 +166,7 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.
 - Flere representative PDF-/lysbildeoppsett, resterende feilflyt, faktisk
-  skjermleseropplesning i innlogget arbeidsområde og nettleserzoom,
+  nettleserzoom (innlogget skjermleseropplesning er bevisst utelatt21.11),
   samt resterende negative e-postlenke-/malkontroller.
 - Slettemeldingen ble ikke observert i brukerprøven, men studenten presiserte
   at den kan ha blitt oversett og ønsket å gå videre.7 lokale kontroller bestod;
