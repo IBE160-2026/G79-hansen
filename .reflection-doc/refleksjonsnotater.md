@@ -856,6 +856,23 @@ API-/databasekontroller. Første «nei» på tomliste-spørsmålet ble avklart m
 
 **Studentens egen refleksjon:** Ikke innhentet her. Rapportutkastet er urørt.
 
+### 21.11.2026 – Agenten utfører avgrensede brukstester
+
+**Hendelse og mål:** Studenten bekreftet tre guidede tastatur-/feilkontroller
+i innlogget app og spurte deretter «kan du gjøre disse testene ?».
+
+**KI-bidrag og kontroll:** Agenten kjørte28 kilde- og21 bibliotekkontroller
+med eksisterende syntetiske testservere, samt5 fokuserte kontrollpunkter for
+tom tekst, retting med tastatur, fokus og smal/forstørret CSS-layout.
+Alle54 bestod. Skjermbildene viste leselig tekst og synlig fokus i de testede
+tilstandene. Ingen ekte modell-/e-postkall eller endring av appkode.
+
+**Avgrensning:** ARIA/fokus og CSS-zoom dokumenteres som automatisert evidens.
+Faktisk opplesning i innlogget app og nettleserzoom er fortsatt uprøvd.
+Se [resultatnotatet](../.docs/implementation-artifacts/usability-logged-in-2026-11-21.md).
+
+**Studentens egen refleksjon:** Ikke innhentet. Rapportutkastet er urørt.
+
 ## Mal for neste hendelse
 
 

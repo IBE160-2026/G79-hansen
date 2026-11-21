@@ -135,8 +135,12 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
    kontrollert på Windows. README har kort oppskrift, portalternativ og tydelig
    demo/live-skille; tekniske detaljer er sammenleggbare. Eventuell kontroll på
    en annen maskin er fortsatt egen leveransekontroll, ikke allerede bevist.
-3. **Brukbarhet og gjenværende feil:** Gjør én samlet manuell hovedflyt, med
-   tastatur/skjermleser og tydelige feilmeldinger. Gjenbruk eksisterende
+3. **Brukbarhet og gjenværende feil:** Innlogget tastaturflyt og tomtekstfeil
+   er brukerbekreftet21.11. [Ny lokal brukskontroll](usability-logged-in-2026-11-21.md)
+   bestod54 kontrollpunkter, inkludert tastaturretting av feil, fokus,
+   bibliotek og smal/forstørret CSS-layout med syntetiske tjenester.
+   Faktisk skjermleseropplesning i innlogget arbeidsområde og nettleserzoom
+   gjenstår. Gjenbruk eksisterende
    innholds-/tilgangsevidens; kjør bare nye tester for faktiske hull/endringer.
    [Kort live-gjennomgang](live-walkthrough-2026-11-19.md) er klargjort;
    innlogget tomtilstand, kildevisning med tre syntetiske avsnitt, én ekte
@@ -145,8 +149,9 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
    Den gamle ventende appoppføringen ble fjernet etter uttrykkelig instruks;
    uavklart fysisk filrest beholdes i operatørjournal.
    Demo-statusfeilen og manuell skjermleserkontroll av demoen er fulgt opp.
-   Innlogget arbeidsområde/PDF-/feilflyt og andre hjelpemiddel-/nettlesergrenser
-   er ikke dekket av denne demotesten. Oppsummer resterende
+   Demoens opplesning dekker ikke innlogget arbeidsområde. Den nye lokale
+   kontrollen dekker avgrenset tastatur/feilflyt, ikke alle hjelpemiddel- og
+   nettlesergrenser. Oppsummer resterende
    live-innloggings-/PDF-/slettebegrensninger ærlig.
 4. **Rapport og levering:** Fyll rapporten med studentens egne vurderinger, og
    bruk refleksjonsnotatene som faktagrunnlag. Sjekk kilder, oppstartsoppskrift,
@@ -160,8 +165,9 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
 - Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.
-- Flere representative PDF-/lysbildeoppsett, full feilflyt, tilgjengelighet i innlogget arbeidsområde
-  og resterende negative e-postlenke-/malkontroller.
+- Flere representative PDF-/lysbildeoppsett, resterende feilflyt, faktisk
+  skjermleseropplesning i innlogget arbeidsområde og nettleserzoom,
+  samt resterende negative e-postlenke-/malkontroller.
 - Slettemeldingen ble ikke observert i brukerprøven, men studenten presiserte
   at den kan ha blitt oversett og ønsket å gå videre.7 lokale kontroller bestod;
   ingen bekreftet feil. Undersøk faktisk visning ved gjentakelse.
