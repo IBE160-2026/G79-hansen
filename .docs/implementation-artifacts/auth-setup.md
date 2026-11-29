@@ -895,3 +895,29 @@ Første kjøring hadde en feil logout-selektor i testscriptet; den ble rettet
 til eksisterende `data-account-logout`, og siste komplette kjøring bestod.
 Ingen appfeil ble funnet. Rålogg/resultat finnes lokalt i ignorert
 `test-results/auth-links-playwright.log` og `auth-links-playwright-result.json`.
+
+### Ekte Playwright-prøve med ventetid29.11 kl.22:14
+
+Etter studentens «fortsett» ble en separat Playwright-kontekst brukt mot
+den offentlige appen. Ledig e-postkvote ble lest uten endring, og nøyaktig
+én forespørsel til eksisterende autorisert testkonto ble akseptert
+kl.22:03:17. Studenten kopierte lenkeadressen fra den nye e-posten til en
+midlertidig loopbackside. Selve lenken ble holdt i minnet, uten logg/Git.
+
+Playwright ventet660 ekte sekunder fra akseptert forespørsel før den åpnet
+lenken. Resultatet kl.22:14:18 var synlig avvisning, skjult nytt-passord- og
+innlogget visning, `authenticated=false` og `recoveryAvailable=false`.
+0 passordskriver og0 JavaScript-feil. Ingen klokke ble fremskyndet i denne prøven.
+
+Operatørhjelperens avvisningskriterium bestod. Instrumenteringen viste
+`callbackSeen=false` og `callbackCodePresent=false`: en code-callback fra
+leverandøren ble ikke observert. Derfor dokumenteres avvisning etter reell
+ventetid, ikke bevis for at appens600-sekundersgrense var den isolerte årsaken.
+Tokenets historikk/leverandørens avvisningsgrunn er ikke uavhengig avklart.
+Den eksakte599/600-grensen er separat kontrollert i den lokale testklokkeprøven.
+
+Nettleser og lokal operatørserver avsluttes av hjelperen etter resultatet.
+Ingen ny konto, passordendring, produksjonsomstart eller kvotereset. Råresultat
+uten e-postlenke ligger lokalt i ignorert
+`test-results/live-expiry-2026-11-29/status.json`; hjelperen er en lokal
+engangsprøve og inngår ikke i applikasjonens eller sensors oppstartsoppskrift.

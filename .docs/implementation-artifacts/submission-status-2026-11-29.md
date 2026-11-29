@@ -35,7 +35,7 @@ til nye obligatoriske funksjoner.
 | Nettutgave | Avhenger av studentens Windows-PC, internett og manuell appstart etter omstart. Sensor kan bruke selvregistrering; nøkkelfri lokal demo er alternativ. Ingen oppetidsgaranti. |
 | PDF | Tekstbaserte PDF-er, høyst40 sider/10 MiB/30 000 uttatte tegn. Windows-isolasjon kreves. Ingen OCR eller tolkning av tabeller/figurer; kompleks leserekkefølge er ikke generelt garantert. Delvis dekning opplyses. |
 | E-post | Bekreftelse/recovery krever samme nettleser/profil innen ti minutter. To globale og to mottakerforsøk per rullerende time deles mellom registrering/recovery, i tillegg til leverandørens ventetid. Ingen grense er nullstilt. |
-| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Begge e-postmalenes HTML er levert av studenten og kontrollert: Reset Password og Confirm signup bruker `{{ .ConfirmationURL }}`.9 målrettede Playwright-scenarier dekker utløp/samtidighet/negative callbacks lokalt med testklokke. Disse tilfellene er fortsatt ikke isolert kontrollert med ekte ubrukt e-post/provider-tokens. Ingen passordendring ble bedt om eller rapportert. |
+| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Begge brukerleverte maler bruker `{{ .ConfirmationURL }}`.9 lokale Playwright-scenarier dekker utløp/samtidighet/negative callbacks. En ekte lenkeprøve ble avvist etter660 sekunders venting kl.22:14, uten passordskjema eller innlogging. Ingen code-callback ble observert; den isolerer ikke tokenavvisning fra appens tidsgrense. Ekte provider-samtidighet/negative registreringslenker er fortsatt ikke ferdig kontrollert. Ingen passordendring ble bedt om eller rapportert. |
 | Lagring/sletting | Eierkontroller og sletting av nye testfiler har datert evidens. En eldre uavklart filrest og tidligere ustabil bred provider-verifikasjon er fortsatt dokumentert i operatør-/arbeidslogger; fysisk full sletting hevdes ikke. |
 | Backup/gjenoppretting | Manuelt startet kryptert appbackup og isolert import/filkontroll er verifisert. Daglig eksport er ikke valgt. Full plattform-/rolle-/live-gjenoppretting, senere slette-/budsjettavstemming og gjentakbart eksplisitt CA-oppsett gjenstår. Bevar gjeldende tilstand fremfor å erstatte den med gamle kopier. |
 | Brukskontroll | Tastatur, smale visninger og faktisk Chromium-zoom200/400 % er kontrollert. Innlogget skjermleseropplesning er bevisst utelatt etter studentens valg; full WCAG og alle nettlesere/operativsystemer er ikke godkjent. |
@@ -51,8 +51,10 @@ utført [en avgrenset ekte gjenopprettingskontroll](auth-setup.md)29.11.
 De manuelle prøvene ble startet av studenten. Senere29.11 ba studenten om
 Playwright og «fortsett». En egen ekte utløpstest ble startet med én
 gjenopprettingsforespørsel til den autoriserte eksisterende testkontoen,
-akseptert kl.22:03:17. Den venter på lenken via en midlertidig lokal testside
-og åpner den først etter minst11 minutter. Resultatet er foreløpig uavklart.
+akseptert kl.22:03:17. Studenten leverte lenkeadressen via en midlertidig lokal
+testside. Playwright åpnet den etter660 ekte sekunder og observerte avvisning
+uten innlogging/recovery-tilgang. Ingen code-callback ble observert, så den
+nøyaktige avvisningsårsaken er ikke isolert. Se [det daterte Auth-notatet](auth-setup.md).
 Ingen konto eller passord endres, og lenken skal ikke deles i chat/Git.
 Testkontoens adresse avventes ikke lenger.
 

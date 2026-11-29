@@ -1004,9 +1004,12 @@ bestilte én recovery-mail. Appen aksepterte forespørselen kl.22:03:17.
 En midlertidig loopbackside mottar lenken i minnet og venter minst11 minutter
 før Playwright åpner den. Lenken skal ikke limes i samtalen eller skrives til Git.
 
-**Status:** Avventer brukerens lenkeinnlegging; ingen testbestått er antatt.
-Ingen passordsendings-/registreringskall eller endring av produksjonsklokken.
-Rapportutkastet er fortsatt urørt.
+**Resultat kl.22:14:** Studenten leverte lenken via loopbackside. Playwright
+åpnet den etter660 ekte sekunder og observerte avvisning, ingen innlogging
+eller nytt-passord-skjema,0 passordskriver/JavaScript-feil. Hjelperens
+avvisningskriterium bestod. Ingen code-callback ble observert, så årsaken er
+ikke isolert til appens tidsgrense. Den lokale599/600-testen er separat.
+Ingen endring av produksjonsklokken eller rapportutkastet.
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
