@@ -106,6 +106,11 @@ av prosjektets avhengigheter eller låsefiler.
 
 ## Gjenstående kontroll
 
+Oppfølging29.11: [Ekstra lokal prøve](final-tests-2026-11-29.md) dekker en
+syntetisk tresiders lysbilde-PDF med to spalter/bildeside, fire PDF-avvisninger,
+retting etter feil og faktisk Chromium-zoom200/400 %. Ingen ny ekte kursfil
+eller live-generering. Tidligere resultater over gjelder fortsatt21.11.
+
 - Ved gjentakelse: undersøk synlig slettemelding i faktisk appvisning. Den
   tidligere observasjonen er usikker; dokumentet er allerede fjernet.
 - Breiere PDF-/lysbildeoppsett, full feilflyt, innlogget tilgjengelighet og

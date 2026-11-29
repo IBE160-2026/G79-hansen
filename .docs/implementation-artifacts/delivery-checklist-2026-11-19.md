@@ -140,7 +140,12 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
    bestod54 kontrollpunkter, inkludert tastaturretting av feil, fokus,
    bibliotek og smal/forstørret CSS-layout med syntetiske tjenester.
    Studenten valgte21.11 å utelate innlogget skjermleseropplesning;
-   den er uprøvd, ikke en ventende test. Nettleserzoom gjenstår. Gjenbruk eksisterende
+   den er uprøvd, ikke en ventende test. [Kontroll29.11](final-tests-2026-11-29.md)
+   bestod faktisk Chromium-zoom200/400 %, ekstra syntetisk lysbilde-PDF med
+   delvis dekning og PDF-feilflyt.215 Python-tester/33 auth-nettleserscenarier
+   og11 ekstra PDF-/zoomscenarier bestod;1 forventet plattformskip.
+   Negative lenketilfeller er kontrollert lokalt, ikke på nytt mot offentlig
+   e-postleverandør. Gjenbruk eksisterende
    innholds-/tilgangsevidens; kjør bare nye tester for faktiske hull/endringer.
    [Kort live-gjennomgang](live-walkthrough-2026-11-19.md) er klargjort;
    innlogget tomtilstand, kildevisning med tre syntetiske avsnitt, én ekte
@@ -165,9 +170,11 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
 - Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.
-- Flere representative PDF-/lysbildeoppsett, resterende feilflyt, faktisk
-  nettleserzoom (innlogget skjermleseropplesning er bevisst utelatt21.11),
-  samt resterende negative e-postlenke-/malkontroller.
+- Ekstra syntetisk lysbildeoppsett/PDF-feilflyt og faktisk Chromium-zoom200/400 %
+  er kontrollert29.11. Breiere ekte PDF-oppsett og andre nettlesere er ikke
+  bevist. Resterende negative e-postlenke-/malkontroller mot offentlig
+  leverandør gjenstår; lokale feiltester bestod29.11. Innlogget
+  skjermleseropplesning er bevisst utelatt21.11.
 - Slettemeldingen ble ikke observert i brukerprøven, men studenten presiserte
   at den kan ha blitt oversett og ønsket å gå videre.7 lokale kontroller bestod;
   ingen bekreftet feil. Undersøk faktisk visning ved gjentakelse.

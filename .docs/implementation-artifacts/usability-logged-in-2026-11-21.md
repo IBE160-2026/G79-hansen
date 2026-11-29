@@ -59,7 +59,8 @@ ble derfor kjørt på nytt med lagret stdout/stderr. Tallene ovenfor gjelder
 de lagrede, vellykkede kjøringene og teller ikke første forsøk dobbelt.
 
 Studenten valgte21.11 å utelate skjermleseropplesning i innlogget arbeidsområde.
-Den er uprøvd og ikke lenger en planlagt test. Faktisk nettleserzoom gjenstår.
+Den er uprøvd og ikke lenger en planlagt test. Faktisk nettleserzoom ble senere
+kontrollert200/400 % i Chromium; se [oppfølging29.11](final-tests-2026-11-29.md).
 Tidligere [Narrator-kontroll](screen-reader-check-2026-11-19.md)
 gjaldt demoen. Ingen ny fysisk mobiltest, full tilgjengelighetsrevisjon eller
 ny direkte kontroll av databaseisolasjon er utført her. Ingen feil som krevde

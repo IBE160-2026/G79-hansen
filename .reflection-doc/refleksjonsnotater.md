@@ -875,6 +875,30 @@ Se [resultatnotatet](../.docs/implementation-artifacts/usability-logged-in-2026-
 
 **Studentens egen refleksjon:** Ikke innhentet. Rapportutkastet er urørt.
 
+### 29.11.2026 – Avsluttende lokale PDF-, innloggings- og zoomtester
+
+**Hendelse og mål:** Studenten ba «kan du gjøre testingene» etter restlisten.
+Agenten fullførte lokale prøver uten å styre Firefox-vinduet som stoppet sist.
+
+**Kontroll og resultat:**215 Python-tester bestod,1 forventet plattformskip;
+33 auth-nettleserscenarier og11 ekstra PDF-/zoomscenarier bestod. Ny syntetisk
+lysbilde-PDF med to spalter og bildeside ga330 tegn fra fysiske sider1/3 og
+varsel om delvis dekning. Fire ugyldige/ustøttede PDF-typer ble riktig avvist.
+Faktisk Chromium-zoom200/400 % beholdt funksjoner/fokus uten vannrett overflyt
+i kontrollerte tilstander. Skjermbilder ble visuelt kontrollert.
+
+**KI-feil og korrigering:** Testhjelperen antok først feil plassering av
+OCR-informasjon og eksakt flyttall4. Endelig test kontrollerer riktig sted og
+flyttallstoleranse. Skjermbildefangst måtte bruke hel visningsflate for å
+unngå klipping ved ekte zoom. Ingen av disse krevde endring av appkode.
+
+**Avgrensning:** Én syntetisk modellrespons og minnelagring; ingen ekte
+modell-/e-postkall eller produksjonsendring. Negative lenketester er lokale,
+ikke nye kontroller av den offentlige leverandøren. Rapportutkastet er urørt.
+Se [datert resultat](../.docs/implementation-artifacts/final-tests-2026-11-29.md).
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 
