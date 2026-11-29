@@ -920,6 +920,25 @@ Se [resultatnotatet](../.docs/implementation-artifacts/delivery-check-2026-11-29
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 – Leveranseoppfølging uten å fullføre rapporten
+
+**Studentens valg:** «gjør de andre punktene også, rapport kan vi ta til slutt».
+
+**Kontroll:** Agenten sammenstilte kjente PDF-/e-post-/drifts-/retensjonsgrenser
+og kontrollerte offentlig app med9 anonyme status-/ugyldig-callback-tilfeller.
+Alle bestod uten innloggings- eller recovery-tilgang. Supabase meldte
+ACTIVE_HEALTHY; offentlig Auth-konfigurasjon viste e-post aktiv, registrering
+tillatt og automatisk bekreftelse avslått. Ingen innstilling ble endret.
+
+**Avgrensning:** Ugyldige testverdier erstatter ikke ekte ubrukt/utløpt lenke.
+Agenten ba om en eksisterende egen testadresse, uten passord eller lenker.
+Malinnhold var ikke tilgjengelig gjennom verktøy/offentlig konfigurasjon;
+ingen standardmal er feilaktig utgitt som aktiv prosjektmal. Ingen e-post,
+konto eller passordendring ble gjort i denne kontrollen. Rapportutkast urørt.
+Se [samlet status](../.docs/implementation-artifacts/submission-status-2026-11-29.md).
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 

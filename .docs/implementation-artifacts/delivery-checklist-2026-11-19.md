@@ -170,6 +170,12 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
 
 ## Åpent og utsatt arbeid
 
+[Samlet leveransestatus29.11](submission-status-2026-11-29.md) skiller utført
+arbeid fra kjente driftsgrenser.9 nye offentlige ugyldig-lenke-kontroller
+bestod uten e-post eller passordendring. Ekte ubrukt/utløpt lenke og aktive
+maler er ikke kontrollert av disse. Testadresse er etterspurt; rapporten
+tas til slutt etter studentens instruks29.11.
+
 - Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.

@@ -1,0 +1,63 @@
+# Leveransestatus og kjente begrensninger – 29.11.2026
+
+Studenten ba om å utføre de øvrige leveransepunktene og ta rapporten til slutt.
+Kjernen er implementert, README/ren installasjon er kontrollert og siste
+kode-/testdokumentasjon lastes opp til eksisterende GitHub-repo.
+Dette notatet samler gjeldende avgrensninger uten å gjøre eldre driftsforslag
+til nye obligatoriske funksjoner.
+
+## Utført
+
+- [Ren installasjon og README-/filkontroll](delivery-check-2026-11-29.md):
+  859 Python-tester og13 demoscenarier bestod;1 forventet plattformskip.
+- [PDF-, auth- og faktisk zoomkontroll](final-tests-2026-11-29.md):
+  215 Python-tester/33 auth-nettleserscenarier/11 ekstra PDF-/zoomscenarier
+  bestod. Disse overlapper den komplette Python-suiten og summeres ikke.
+- Tidligere ekte generering/lagring/gjenåpning/sletting, e-postregistrering,
+  passordbytte og fysisk PC/mobil-fremdrift er dokumentert med dato og
+  brukerbekreftelser. De er ikke kjørt på nytt som del av dokumentleveringen.
+- Supabase-prosjektet svarte `ACTIVE_HEALTHY` i Paris29.11. En separat lesing
+  av offentlig Auth-konfigurasjon ga e-postleverandør aktiv, registrering
+  tillatt og automatisk e-postbekreftelse avslått. Ingen innstilling ble endret.
+-9 kontroller mot den offentlige appen29.11 bestod: anonym status/no-store/
+  Secure-HttpOnly-binding, avvisning av manglende parametre, ikke-utstedt
+  state/testkode, gjentakelse av samme avviste URL og duplisert code for både
+  bekreftelses- og gjenopprettingscallback. Ingen innloggings-/recovery-tilgang
+  ble opprettet. Dette brukte bare ugyldige testverdier, ikke ekte e-postlenker.
+
+## Teknisk avgrensning ved skoleinnlevering
+
+| Område | Gjeldende grense og konsekvens |
+| --- | --- |
+| Nettutgave | Avhenger av studentens Windows-PC, internett og manuell appstart etter omstart. Sensor kan bruke selvregistrering; nøkkelfri lokal demo er alternativ. Ingen oppetidsgaranti. |
+| PDF | Tekstbaserte PDF-er, høyst40 sider/10 MiB/30 000 uttatte tegn. Windows-isolasjon kreves. Ingen OCR eller tolkning av tabeller/figurer; kompleks leserekkefølge er ikke generelt garantert. Delvis dekning opplyses. |
+| E-post | Bekreftelse/recovery krever samme nettleser/profil innen ti minutter. To globale og to mottakerforsøk per rullerende time deles mellom registrering/recovery, i tillegg til leverandørens ventetid. Ingen grense er nullstilt. |
+| E-postakseptanse | Positive brukerprøver og lokale negative tester finnes. Ekte ubrukt lenke i feil nettleser, faktisk lenkeutløp/replay/overlapp og egne e-postmaler er ikke ferdig kontrollert mot offentlig leverandør. De9 nye HTTP-kontrollene ovenfor lukker ikke disse punktene. |
+| Lagring/sletting | Eierkontroller og sletting av nye testfiler har datert evidens. En eldre uavklart filrest og tidligere ustabil bred provider-verifikasjon er fortsatt dokumentert i operatør-/arbeidslogger; fysisk full sletting hevdes ikke. |
+| Backup/gjenoppretting | Manuelt startet kryptert appbackup og isolert import/filkontroll er verifisert. Daglig eksport er ikke valgt. Full plattform-/rolle-/live-gjenoppretting, senere slette-/budsjettavstemming og gjentakbart eksplisitt CA-oppsett gjenstår. Bevar gjeldende tilstand fremfor å erstatte den med gamle kopier. |
+| Brukskontroll | Tastatur, smale visninger og faktisk Chromium-zoom200/400 % er kontrollert. Innlogget skjermleseropplesning er bevisst utelatt etter studentens valg; full WCAG og alle nettlesere/operativsystemer er ikke godkjent. |
+
+Utprøvingen er avtalt for ikke-sensitivt testmateriale. Dokumentasjonen
+hevder ikke full produksjons- eller fysisk retensjonsakseptanse.
+Reservekonto overleveres bare separat privat dersom sensor trenger den.
+
+## Hva venter på brukeren eller senere arbeid?
+
+For genuine e-postprøver er studenten bedt om adressen til en eksisterende
+egen testkonto. Ingen passord/lenke er bedt delt i chat, og ingen testepost,
+ny konto eller passordendring er utført av agenten i denne oppfølgingen.
+
+Det tilkoblede Supabase-verktøyet kan lese prosjektstatus, men eksponerer
+ikke Auth-malinnhold. Offentlige Auth-innstillinger viser heller ikke malene.
+Ingen separat lokal Management API-tilgang var tilgjengelig ved kontrollen.
+Faktiske maler må derfor inspiseres gjennom en autorisert tilgang senere;
+standardmalene i [leverandørdokumentasjonen](https://supabase.com/docs/guides/auth/auth-email-templates)
+beviser ikke prosjektets aktive malinnhold.
+
+Refleksjonsrapport og endelig avklaring av fullstendige rapport-/vedleggskrav
+tas til slutt etter studentens instruks. Rapportutkastet er urørt.
+Siste felles status følger [leveransesjekklisten](delivery-checklist-2026-11-19.md).
+
+Råresultater for offentlig avvisning og lesing av Auth-flagg ligger lokalt
+i ignorert `test-results/delivery-check-2026-11-29/`. Ingen tokens, passord,
+ekte e-postlenker eller private sensoropplysninger legges i Git.

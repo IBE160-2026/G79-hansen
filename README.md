@@ -17,6 +17,8 @@ Siste [lokale PDF-, innloggings- og zoomtester](.docs/implementation-artifacts/f
 bestod 29.11; resultatene skiller syntetiske tjenester fra tidligere ekte brukerprøver.
 [Ren installasjon og leveransekontroll29.11](.docs/implementation-artifacts/delivery-check-2026-11-29.md)
 bestod med 859 Python-tester og 13 demoscenarier i nettleser på samme Windows-PC.
+Se [samlet leveransestatus og kjente begrensninger](.docs/implementation-artifacts/submission-status-2026-11-29.md)
+for gjeldende PDF-, e-post-, drifts- og gjenopprettingsgrenser.
 
 ## Til sensor – innlevering via GitHub
 

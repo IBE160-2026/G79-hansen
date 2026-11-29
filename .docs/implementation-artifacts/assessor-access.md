@@ -49,7 +49,7 @@ Ingen konto- eller prosjektadministratorrolle hos Supabase er nødvendig.
 
 Generering bruker serverens avgrensede testbudsjett. Modellens svar må
 kontrolleres mot kilden. Se [dokumenterte resultater og åpne grenser](hosting-acceptance.md)
-og [PDF-prøven](pdf-acceptance-2026-11-21.md).
+og [samlet leveransestatus/begrensninger29.11](submission-status-2026-11-29.md).
 
 ## Overleveringsstatus
 
