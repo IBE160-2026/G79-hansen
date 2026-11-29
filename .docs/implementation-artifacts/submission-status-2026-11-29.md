@@ -66,14 +66,18 @@ lagret konfigurasjon. Ingen malendring var nødvendig eller ble utført.
 Standardmalene i [leverandørdokumentasjonen](https://supabase.com/docs/guides/auth/auth-email-templates)
 er kun sammenligningsgrunnlag.
 
-Refleksjonsrapport og endelig avklaring av fullstendige rapport-/vedleggskrav
-tas til slutt etter studentens instruks. Studenten presiserte at alt
+Refleksjonsrapporten er nå samlet i et første sammenhengende
+[utkast](../../.reflection-doc/refleksjonsrapport-utkast.md) basert på
+studentens intervjusvar29.11. Personlige erfaringer, KI-støttet drøfting og
+prosjektfakta er skilt. Studentens gjennomlesing og endelige godkjenning
+gjenstår; lokal rapportmal er brukt uten å gjøre den til et bekreftet
+fullstendig formkrav. Studenten presiserte at alt
 tilgjengelig kravmateriale er lastet opp; applikasjon/GitHub er avstemt mot
 dette. [Leveransepakken og sensorens tilgangsvei](assessor-access.md) er
 klargjort. Ingen nye kravfiler etterspørres for kodeleveransen.
 Offentlig tilgjengelighet ble lest kontrollert29.11 kl.22:20. Nettappen
 krever fortsatt at PC/app/internett er tilgjengelig ved vurdering.
-Rapportutkastet er urørt.
+Rapportarbeidet endrer ikke de daterte kode-/testresultatene ovenfor.
 Siste felles status følger [leveransesjekklisten](delivery-checklist-2026-11-19.md).
 
 Råresultater for offentlig avvisning og lesing av Auth-flagg ligger lokalt

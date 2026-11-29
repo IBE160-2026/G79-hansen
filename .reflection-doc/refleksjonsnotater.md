@@ -1039,6 +1039,116 @@ ble endret; sensorveiledningen forklarer behovet for strømtilkoblet PC.
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 – Rapportintervju, første svar fra studenten
+
+**Spørsmål:** Hvorfor StudyBuddy, hvilken tidligere erfaring, og hva var mest krevende?
+
+**Studentens egne ord:**
+
+> jeg valgte den, fordi jeg var usikker på hvor vanskelig dette kom til å bli, men tror egentlig jeg kunne valgt noe vanskeligere, men valgte å bare fortsette med den. på grunn av at jeg hadde veldig lite erfaring med dette før vi begynte. vet ikke helt hva jeg synes er mest krevende
+
+**Faktagrunnlag til rapporten:** Studenten valgte oppgaven med utgangspunkt i
+usikkerhet om vanskelighetsgrad og svært lite tidligere erfaring. Nå tror
+studenten at en vanskeligere oppgave kunne vært mulig, men valgte å fortsette.
+Studenten har foreløpig ikke identifisert hva som var mest krevende.
+Det er ikke oppgitt mer presist hvilken programmerings-/KI-erfaring studenten
+hadde, eller hvorfor vurderingen av mulig vanskelighetsgrad har endret seg.
+Disse punktene skal utdypes med studentens egne svar, ikke antas.
+
+**Oppfølgingssvar fra studenten:**
+
+> bare at kanskje jeg undervurderte hvor god KI er på programmering og forstå hva jeg vil. Bare at ki kjører tester veldig nøye og mye
+
+**Oppdatert faktagrunnlag:** Studenten tror at KI-ens evne til å programmere
+og forstå ønskene ble undervurdert ved oppgavevalget. Studenten opplever
+KI-testingen som grundig og omfattende. Dette beskriver studentens vurdering
+av KI-bidraget; svaret gir foreløpig ikke et konkret eksempel på studentens
+egen kvalitetskontroll eller hvordan testmengden påvirket arbeidsopplevelsen.
+
+**Studentens neste svar om manuell testing og veiledning:**
+
+> i alle testene jeg gjorde så fungerte appen, fikk og god guiding på ting jeg måtte gjøre fysisk, som ikke KI gjorde,
+
+**Studentens presisering om testmengden:**
+
+> Mengden testing av i en periode ganske omfattende, som gjorde at jeg stoppet den veldig omfattende testing og gjorde testingen enklere
+
+**Oppdatert egenrefleksjonsgrunnlag:** Studenten opplevde at appen fungerte
+i de testene studenten selv gjennomførte, og at KI ga nyttig veiledning til
+manuelle trinn. Studenten opplyser også at testingen i en periode ble så
+omfattende at studenten stoppet den svært omfattende testingen og gjorde
+den enklere. Dette er en konkret oppgitt beslutning om arbeidsomfang.
+Hvilke tester studenten ønsket å prioritere, hva som motiverte forenklingen
+og hva studenten lærte av beslutningen, er ennå ikke utdypet. Det er ikke
+utledet at testdekningen var fullstendig eller at alle mulige feil var borte.
+
+**Studentens begrunnelse for å forenkle:**
+
+> det brukte veldig mye av context window, siden jeg bare har plus abonnement, så ble det for omfattende, og den brukte raskt opp context vindu. det var og en tilbakemelding på prd som sa at dette ble for omfattende ift valgt prosjekt
+
+**Oppdatert egenrefleksjonsgrunnlag:** Studenten knytter forenklingen til
+ressursbegrensningene som ble opplevd med eget KI-abonnement, og til PRD-
+tilbakemeldingen om prosjektets omfang. Tilbakemeldingen omtaler omfanget;
+det er ikke dermed hevdet at faglærer ba om å fjerne bestemte tester.
+Studentens bruk av begrepet «context window» skal avklares før rapporten
+eventuelt forklarer om dette gjaldt samtalens oversikt/hukommelse, venting
+pga. bruksgrense, eller begge deler. Ingen produktgrenser antas fra abonnementet.
+
+**Studentens avklaring om venting og egen forståelse:**
+
+> ja jeg måtte vente, tror ikke den mistet oversikten, men det tok litt for lang tid ift tidsfristen på prosjektet og hvor mye tid jeg måtte bruke på oppgaven. jeg kan lite om koden, så selve koden blir vanskelig å forklare, men jeg kan forklare hva appen gjør og hva du kan gjøre i den
+
+**Avklart egenrefleksjonsgrunnlag:** Studenten opplevde venting ved nådd
+bruksgrense, og tror ikke KI mistet oversikten over arbeidet. Rapporten skal
+derfor beskrive venting/bruksbegrensning, ikke gjøre oppbrukt kontekstvindu
+eller hukommelsestap til en etablert årsak. Tidsbruken ble opplevd som stor
+i forhold til prosjektfristen og tiden studenten kunne bruke på oppgaven.
+Studenten oppgir begrenset kodeforståelse og vansker med å forklare selve
+koden, men mener å kunne forklare appens funksjoner og bruk. Det skal ikke
+skrives at studenten selv kunne forklare alle tekniske mekanismer.
+
+**Studentens læringspunkt og spørsmål om personvern:**
+
+> jeg vet mye mer om hva KI er kapabel til å gjøre, hva den skjønner av prompting. hva mener du med personvern, er ikke det man laster opp personlig egentlig til sin egen konto
+
+**Oppdatert egenrefleksjonsgrunnlag:** Studenten opplever å ha fått bedre
+forståelse av hva KI er i stand til å gjøre og hvordan KI forstår prompting.
+Studenten stilte spørsmål om forholdet mellom privat kontotilgang og personvern.
+En egen normativ vurdering av deling, eksterne behandlere og informasjon til
+brukeren er foreløpig ikke gitt. Veiledende forklaringer fra agenten skal
+holdes atskilt fra studentens egne refleksjoner.
+
+**Studentens tilslutning til personvernformulering:**
+
+Etter forklaring av privat kontotilgang og ekstern behandling foreslo agenten:
+
+> Jeg mener brukeren bør få tydelig informasjon om at teksten sendes til OpenAI når læringsmaterialet genereres, og hva som lagres når man velger Lagre. Dokumentene er knyttet til brukerens egen konto, men eksterne tjenester behandler innholdet. Brukeren bør derfor kunne ta et informert valg om hvilket materiale som lastes opp.
+
+Studenten svarte: «er enig i ditt forslag».
+
+Avsnittet kan brukes som en vurdering studenten har sluttet seg til.
+Ordlyden er foreslått av KI og godkjent av studenten; den skal ikke omtales
+som en uoppfordret originalformulering eller bevis for tidligere kunnskap.
+
+**Studentens svar om tilfredshet og mulige endringer:**
+
+> er fornøyd med at vi har fått med alle funksjonene vi ville, vet ikke helt hva jeg ville gjort annerledes
+
+Studenten er fornøyd med at ønskede funksjoner er med, men har ikke et klart
+svar på hva som ville blitt gjort annerledes. Rapporten skal bevare denne
+usikkerheten og ikke tillegge studenten en bestemt alternativ fremgangsmåte.
+
+### 29.11.2026 – Første sammenhengende rapportutkast fra intervjuet
+
+Svarene ovenfor er samlet i [rapportutkastet](refleksjonsrapport-utkast.md).
+KI har strukturert teksten, bearbeidet språket og foreslått faglig drøfting.
+Personlige erfaringer er holdt atskilt fra dokumenterte prosjektfakta og
+tekniske testresultater. Venting ved bruksgrense er brukt som forklaring;
+tap av oversikt eller oppbrukt kontekstvindu er ikke etablert som årsak.
+Oppdatert prosjektbeskrivelse tar med faktisk publisering og daterte
+sluttkontroller, med fortsatt åpne tekniske begrensninger. Studentens
+gjennomlesing av hele utkastet gjenstår; teksten er ikke endelig godkjent.
+
 ## Mal for neste hendelse
 
 
