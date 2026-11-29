@@ -59,3 +59,19 @@ Push fullfoert fra fe0b951 til ffd9a65. Refleksjonsgrunnlag, delt BMAD-oppsett o
 
 ### ?pne punkter
 Ingen nye.
+
+## 2026-11-29 kl. 22:59 — Fredrik
+
+### Oppgave
+Fortsette rapportintervjuet og samle studentens erfaringer i et første sammenhengende refleksjonsrapportutkast. Siste svar bekrefter tilfredshet med at ønskede funksjoner er med, men usikkerhet om hva studenten ville gjort annerledes.
+
+### Plan
+- Bruke studentens egne intervjusvar og eksisterende prosjekt-/testdokumentasjon.
+- Bevare usikkerhet og skille funksjonsforståelse fra teknisk kodekontroll.
+- Kontrollere tekst, lokale lenker og whitespace; oppdatere refleksjonsgrunnlag og rapportstatus.
+
+### Resultat
+Første sammenhengende utkast på omtrent3 200 ord i `.reflection-doc/refleksjonsrapport-utkast.md`, etter lokal rapportmal. Studentens valg av oppgave, KI-erfaring, manuell deltakelse, omfattende testing, venting ved bruksgrense, begrensede kodeforståelse og tilfredshet er tatt med. Ingen oppdiktet alternativ arbeidsplan eller hardest-del er tillagt studenten. Personvernformuleringen er merket som KI-forslag studenten godkjente; hele rapporten avventer gjennomlesing. Faglig drøfting er tydelig KI-støttet. Utdaterte beskrivelser av hosting/teststatus er erstattet med daterte fakta og begrensninger. Intervjusvar bevart i refleksjonsnotatene, og gjeldende leveransestatus oppdatert.99 lokale lenker bestod, ingen fyll-inn-felt igjen i rapportutkastet, git diff --check bestod. Ingen nye funksjonstester var nødvendige for rene dokumentendringer. Dokumentendringene er committet lokalt i b2d4f4d; ingen push. Eksisterende rapportpunkt i issues.md oppdatert fremfor duplisert. Malens lengde er veiledende og er ikke gjort til et nytt bekreftet emnekrav.
+
+### Åpne punkter
+- Studenten må lese gjennom utkastet og korrigere/godkjenne språk, erfaringer og vurderinger før rapporten ferdigstilles. Videreføres i eksisterende skoleleveransepunkt i issues.md.
