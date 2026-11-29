@@ -372,11 +372,18 @@ npm ci
 npx playwright install chromium
 node tests/browser-demo.cjs
 node tests/browser-auth.cjs
+node tests/browser-auth-links.cjs
 ```
 
 Testscriptet starter og stopper selv en lokal uvicorn-prosess på en ledig port. Hvis Playwright Chromium mangler, prøver det installert Microsoft Edge. Sett eventuelt `$env:DEMO_BROWSER_CHANNEL = "msedge"` for å velge Edge direkte. `DEMO_BASE_URL` kan peke mot en allerede kjørende lokal demo.
 
 Kontotestene bruker en virkelig nettleser og en lokal server med en adapter som bare finnes i `tests/`. Python-testene kontrollerer også det låste Supabase-SDK-et mot syntetisk HTTP-transport. De dekker sikkerhetsmatrisen, uavhengige nettlesere og PKCE-forsøk, CSRF/Origin, provider-validering, refresh, kapasitets-/utløpsgrenser og trygg håndtering av feil/logging/lagring. Dette er offline verifisering; ekte e-post, bekreftelse og innlogging må gjennomføres separat før live akseptanse kan godkjennes.
+
+`browser-auth-links.cjs` tester feil nettleser, gjenbruk, samtidige callback-forsøk
+og utløpsgrensen på 600 sekunder med en styrt klokke i en egen lokal testserver.
+Det sendes ingen ekte e-post og ingen passord endres. Se
+[resultat og avgrensning](.docs/implementation-artifacts/auth-setup.md) for de ni
+scenariene som bestod29.11. Testkontrollrutene finnes bare i testappen.
 
 Nettlesertestene dekker alle fire deler, kildevisning, separate posisjoner og svar, tastatur/fokus, antall genereringskall, duplikatvern, reset med et forsinket svar som ignorerer kansellering, feil ved første innlasting, semantisk ugyldige svar og eksplisitt retry. Både innlasting og generering har et tidsavbrudd på 15 sekunder som testes med reell ventetid. De kontrollerer horisontal overløp ved 320/390/480 piksler og 200 % layoutzoom og legger skjermbilder i den ignorerte mappen `test-results/`. Dette er automatiserte nettlesersjekker; en full manuell skjermleser- og WCAG-vurdering er ikke gjennomført.
 

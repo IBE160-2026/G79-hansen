@@ -860,3 +860,38 @@ Ingen malendring var nødvendig eller utført. Innholdet er brukerlevert fra
 dashboardet, ikke uavhengig hentet med Management API. Kontrollens omfang er
 HTML-innhold og lenkevariabel; emnefelt, avsender og full rendering hos alle
 e-postklienter er ikke kontrollert på nytt. Ingen ny e-post eller passordendring.
+
+### Målrettet Playwright-kontroll29.11
+
+Etter «kan du bruke playwright for å gjøre testene ?» ble en gjenbrukbar,
+lokal nettleserprøve lagt til:
+
+```powershell
+node tests/browser-auth-links.cjs
+```
+
+**9 scenarier bestod** med Chromium158.0.8127.18:
+
+- Ubrukt recovery-callback avvises i en annen nettleserkontekst før exchange.
+- Originalkonteksten kan fortsatt åpne callbacken til begrenset recovery.
+- En brukt callback gjenskaper ikke tilgang etter recovery-utlogging.
+- Ubrukt recovery-callback virker etter599 sekunder og avvises nøyaktig ved600.
+- To overlappende forespørsler har forskjellige states. To samtidige kall til
+  samme callback gir nøyaktig én success/én invalid og én exchange; den andre
+  selvstendige callbacken fungerer fortsatt.
+- Ubrukt registreringscallback avvises i feil kontekst og utløper ved600 sekunder.
+-0 passordskriver, eksterne nettleserforespørsler og JavaScript-feil.
+
+`tests/auth_links_browser_app.py` gjenbruker syntetisk Auth/e-post fra den
+eksisterende testappen. Bare den lokale testserverens registry-klokke flyttes;
+Windows-klokke, produksjonskonfigurasjon, journal og ekte provider-tokens
+endres ikke. Testen binder en ledig loopbackport og lukker sine prosesser.
+Ingen produktkode, ekte e-post, konto eller passord er endret.
+
+Dette er nettleser-/HTTP-integrasjon med syntetisk leverandør og styrt tid.
+Den erstatter ikke faktisk venting på ubrukt e-postlenke eller providerens
+tokenutløp/samtidighet. Manuelle ekte resultater over beholder sin avgrensning.
+Første kjøring hadde en feil logout-selektor i testscriptet; den ble rettet
+til eksisterende `data-account-logout`, og siste komplette kjøring bestod.
+Ingen appfeil ble funnet. Rålogg/resultat finnes lokalt i ignorert
+`test-results/auth-links-playwright.log` og `auth-links-playwright-result.json`.

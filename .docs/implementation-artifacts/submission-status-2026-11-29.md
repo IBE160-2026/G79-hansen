@@ -13,6 +13,9 @@ til nye obligatoriske funksjoner.
 - [PDF-, auth- og faktisk zoomkontroll](final-tests-2026-11-29.md):
   215 Python-tester/33 auth-nettleserscenarier/11 ekstra PDF-/zoomscenarier
   bestod. Disse overlapper den komplette Python-suiten og summeres ikke.
+- Målrettet `node tests/browser-auth-links.cjs`:9 nye lokale Playwright-
+  scenarier bestod29.11 for feil nettleser, gjenbruk, samtidighet og grensen
+  599/600 sekunder. Leverandør/e-post er syntetisk, og bare testklokken styres.
 - Tidligere ekte generering/lagring/gjenåpning/sletting, e-postregistrering,
   passordbytte og fysisk PC/mobil-fremdrift er dokumentert med dato og
   brukerbekreftelser. De er ikke kjørt på nytt som del av dokumentleveringen.
@@ -32,7 +35,7 @@ til nye obligatoriske funksjoner.
 | Nettutgave | Avhenger av studentens Windows-PC, internett og manuell appstart etter omstart. Sensor kan bruke selvregistrering; nøkkelfri lokal demo er alternativ. Ingen oppetidsgaranti. |
 | PDF | Tekstbaserte PDF-er, høyst40 sider/10 MiB/30 000 uttatte tegn. Windows-isolasjon kreves. Ingen OCR eller tolkning av tabeller/figurer; kompleks leserekkefølge er ikke generelt garantert. Delvis dekning opplyses. |
 | E-post | Bekreftelse/recovery krever samme nettleser/profil innen ti minutter. To globale og to mottakerforsøk per rullerende time deles mellom registrering/recovery, i tillegg til leverandørens ventetid. Ingen grense er nullstilt. |
-| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Begge e-postmalenes HTML er deretter levert av studenten og kontrollert: Reset Password og Confirm signup bruker `{{ .ConfirmationURL }}`. Første lenkes avvisning isolerer ikke årsaken. Faktisk ubrukt lenkeutløp, samtidighet og negative registreringslenker er fortsatt uprøvd. Ingen passordendring ble bedt om eller rapportert. |
+| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Begge e-postmalenes HTML er levert av studenten og kontrollert: Reset Password og Confirm signup bruker `{{ .ConfirmationURL }}`.9 målrettede Playwright-scenarier dekker utløp/samtidighet/negative callbacks lokalt med testklokke. Disse tilfellene er fortsatt ikke isolert kontrollert med ekte ubrukt e-post/provider-tokens. Ingen passordendring ble bedt om eller rapportert. |
 | Lagring/sletting | Eierkontroller og sletting av nye testfiler har datert evidens. En eldre uavklart filrest og tidligere ustabil bred provider-verifikasjon er fortsatt dokumentert i operatør-/arbeidslogger; fysisk full sletting hevdes ikke. |
 | Backup/gjenoppretting | Manuelt startet kryptert appbackup og isolert import/filkontroll er verifisert. Daglig eksport er ikke valgt. Full plattform-/rolle-/live-gjenoppretting, senere slette-/budsjettavstemming og gjentakbart eksplisitt CA-oppsett gjenstår. Bevar gjeldende tilstand fremfor å erstatte den med gamle kopier. |
 | Brukskontroll | Tastatur, smale visninger og faktisk Chromium-zoom200/400 % er kontrollert. Innlogget skjermleseropplesning er bevisst utelatt etter studentens valg; full WCAG og alle nettlesere/operativsystemer er ikke godkjent. |

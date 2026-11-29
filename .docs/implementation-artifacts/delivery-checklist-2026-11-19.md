@@ -179,6 +179,11 @@ Reset Password og Confirm signup bruker riktig `{{ .ConfirmationURL }}`.
 Ubrukt tidsstyrt utløp er ikke kontrollert av dette. Testkonto er identifisert;
 rapporten tas til slutt etter instruksen29.11.
 
+Senere29.11 bestod9 målrettede scenarier i `tests/browser-auth-links.cjs`:
+feil nettleser, gjenbruk, overlapp/samtidighet og grensen599/600 sekunder.
+Dette bruker syntetisk leverandør og styrt klokke i testserveren. Faktisk
+venting på ubrukt offentlig e-postlenke er fortsatt separat, ikke markert fullført.
+
 - Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.

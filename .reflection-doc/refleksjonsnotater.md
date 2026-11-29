@@ -974,6 +974,26 @@ Ingen e-post, passord-/kontoendring eller endring av rapportutkastet.
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 – Målrettede lenketester i Playwright
+
+**Studentens valg:** «kan du bruke playwright for å gjøre testene ?».
+
+**KI-bidrag og kontroll:** Agenten la til en gjenbrukbar nettleserprøve og
+egen testfixture med syntetisk Auth/e-post og styrt serverklokke.9 scenarier
+bestod: feil kontekst, originalkontekst etter avvisning, gjenbruk etter logout,
+gyldig lenke ved599 sekunder/avvisning ved600, samtidige callback-forsøk og
+negative registreringscallbacks.0 passordskriver/eksterne nettleserkall/JS-feil.
+
+**Korrigering:** Første testkjøring brukte en logout-selektor som ikke fantes.
+Den ble rettet til eksisterende `data-account-logout`; siste fulle kjøring
+bestod. Ingen endring av appkode eller reelle kontoer/passord/e-post.
+
+**Avgrensning:** Klokken ble styrt bare i den lokale testserveren. Dette
+erstatter ikke ubrukt ekte lenke med faktisk ventetid eller providerens
+tokenutløp. Rapportutkastet er urørt.
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 
