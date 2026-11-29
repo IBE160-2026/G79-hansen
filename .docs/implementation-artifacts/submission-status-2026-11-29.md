@@ -48,8 +48,13 @@ Reservekonto overleveres bare separat privat dersom sensor trenger den.
 
 Den eksisterende bekreftede testkontoen er identifisert, og studenten har
 utført [en avgrenset ekte gjenopprettingskontroll](auth-setup.md)29.11.
-Agenten har ikke sendt e-post eller opprettet konto/endret passord. Ingen
-passord eller lenke er bedt delt i chat. Adressen avventes ikke lenger.
+De manuelle prøvene ble startet av studenten. Senere29.11 ba studenten om
+Playwright og «fortsett». En egen ekte utløpstest ble startet med én
+gjenopprettingsforespørsel til den autoriserte eksisterende testkontoen,
+akseptert kl.22:03:17. Den venter på lenken via en midlertidig lokal testside
+og åpner den først etter minst11 minutter. Resultatet er foreløpig uavklart.
+Ingen konto eller passord endres, og lenken skal ikke deles i chat/Git.
+Testkontoens adresse avventes ikke lenger.
 
 Verktøytilkoblingen eksponerer ikke Auth-malinnhold. Studenten fant igjen
 Supabase-tilgangen og limte29.11 inn HTML fra Reset Password og Confirm signup.

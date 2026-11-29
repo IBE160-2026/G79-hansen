@@ -994,6 +994,22 @@ tokenutløp. Rapportutkastet er urørt.
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 kl.22:03 – Ekte Playwright-utløpstest klargjort
+
+**Studentens instruks:** Fortsett med Playwright etter den lokale lenketesten.
+
+**Handling:** En lesekontroll bekreftet ledig e-postkvote og én bekreftet
+eksisterende testkonto. Playwright startet en egen nettleserkontekst og
+bestilte én recovery-mail. Appen aksepterte forespørselen kl.22:03:17.
+En midlertidig loopbackside mottar lenken i minnet og venter minst11 minutter
+før Playwright åpner den. Lenken skal ikke limes i samtalen eller skrives til Git.
+
+**Status:** Avventer brukerens lenkeinnlegging; ingen testbestått er antatt.
+Ingen passordsendings-/registreringskall eller endring av produksjonsklokken.
+Rapportutkastet er fortsatt urørt.
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 
