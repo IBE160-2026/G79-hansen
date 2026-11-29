@@ -32,7 +32,7 @@ til nye obligatoriske funksjoner.
 | Nettutgave | Avhenger av studentens Windows-PC, internett og manuell appstart etter omstart. Sensor kan bruke selvregistrering; nøkkelfri lokal demo er alternativ. Ingen oppetidsgaranti. |
 | PDF | Tekstbaserte PDF-er, høyst40 sider/10 MiB/30 000 uttatte tegn. Windows-isolasjon kreves. Ingen OCR eller tolkning av tabeller/figurer; kompleks leserekkefølge er ikke generelt garantert. Delvis dekning opplyses. |
 | E-post | Bekreftelse/recovery krever samme nettleser/profil innen ti minutter. To globale og to mottakerforsøk per rullerende time deles mellom registrering/recovery, i tillegg til leverandørens ventetid. Ingen grense er nullstilt. |
-| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Første lenke ble avvist både privat og vanlig; dette isolerer ikke årsaken til avvisningen. Faktisk ubrukt lenkeutløp, samtidighet, negative registreringslenker og aktive maler er fortsatt uprøvd. Ingen passordendring ble bedt om eller rapportert. |
+| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Begge e-postmalenes HTML er deretter levert av studenten og kontrollert: Reset Password og Confirm signup bruker `{{ .ConfirmationURL }}`. Første lenkes avvisning isolerer ikke årsaken. Faktisk ubrukt lenkeutløp, samtidighet og negative registreringslenker er fortsatt uprøvd. Ingen passordendring ble bedt om eller rapportert. |
 | Lagring/sletting | Eierkontroller og sletting av nye testfiler har datert evidens. En eldre uavklart filrest og tidligere ustabil bred provider-verifikasjon er fortsatt dokumentert i operatør-/arbeidslogger; fysisk full sletting hevdes ikke. |
 | Backup/gjenoppretting | Manuelt startet kryptert appbackup og isolert import/filkontroll er verifisert. Daglig eksport er ikke valgt. Full plattform-/rolle-/live-gjenoppretting, senere slette-/budsjettavstemming og gjentakbart eksplisitt CA-oppsett gjenstår. Bevar gjeldende tilstand fremfor å erstatte den med gamle kopier. |
 | Brukskontroll | Tastatur, smale visninger og faktisk Chromium-zoom200/400 % er kontrollert. Innlogget skjermleseropplesning er bevisst utelatt etter studentens valg; full WCAG og alle nettlesere/operativsystemer er ikke godkjent. |
@@ -48,12 +48,13 @@ utført [en avgrenset ekte gjenopprettingskontroll](auth-setup.md)29.11.
 Agenten har ikke sendt e-post eller opprettet konto/endret passord. Ingen
 passord eller lenke er bedt delt i chat. Adressen avventes ikke lenger.
 
-Det tilkoblede Supabase-verktøyet kan lese prosjektstatus, men eksponerer
-ikke Auth-malinnhold. Offentlige Auth-innstillinger viser heller ikke malene.
-Ingen separat lokal Management API-tilgang var tilgjengelig ved kontrollen.
-Faktiske maler må derfor inspiseres gjennom en autorisert tilgang senere;
-standardmalene i [leverandørdokumentasjonen](https://supabase.com/docs/guides/auth/auth-email-templates)
-beviser ikke prosjektets aktive malinnhold.
+Verktøytilkoblingen eksponerer ikke Auth-malinnhold. Studenten fant igjen
+Supabase-tilgangen og limte29.11 inn HTML fra Reset Password og Confirm signup.
+Begge har lenkemålet `{{ .ConfirmationURL }}`, slik oppsettet forventer.
+Dette er kontroll av brukerlevert malinnhold, ikke en uavhengig lesing av
+lagret konfigurasjon. Ingen malendring var nødvendig eller ble utført.
+Standardmalene i [leverandørdokumentasjonen](https://supabase.com/docs/guides/auth/auth-email-templates)
+er kun sammenligningsgrunnlag.
 
 Refleksjonsrapport og endelig avklaring av fullstendige rapport-/vedleggskrav
 tas til slutt etter studentens instruks. Rapportutkastet er urørt.

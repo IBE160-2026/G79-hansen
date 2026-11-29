@@ -75,8 +75,9 @@ ikke en påstand om at alle kriterier er ferdig oppfylt.
 1. Fullfør gjenværende PDF-/feilflyt og innlogget tilgjengelighet
    med tillatte testdata. Innlogget tastatur/feil er kontrollert21.11;
    faktisk Chromium-zoom200/400 % og ekstra syntetisk lysbilde-/PDF-feilflyt
-   bestod29.11. Lokale auth-feiltester bestod også; negative lenker/maler mot
-   offentlig leverandør gjenstår. Innlogget opplesning er bevisst utelatt21.11.
+   bestod29.11. Lokale auth-feiltester bestod også; resterende negative
+   lenketilfeller mot offentlig leverandør er åpne. HTML fra begge e-postmaler
+   er levert av studenten og kontrollert29.11. Innlogget opplesning er bevisst utelatt21.11.
    Kort PDF-hovedflyt og fysisk toveis fremdrift/
    uavhengig utlogging/gjenåpning etter omstart er brukerbekreftet21.11.
    Praktisk listekontroll mellom kontoer er også brukerbekreftet21.11 og

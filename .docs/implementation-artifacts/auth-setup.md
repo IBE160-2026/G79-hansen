@@ -842,6 +842,21 @@ ble bedt om eller rapportert, og agenten utførte ingen passordmutasjon.
 Det tidligere vellykkede passordbyttet15.11 ble ikke bedt gjentatt.
 
 Faktisk tidsstyrt utløp av en ubrukt lenke, samtidige ekte forsøk, negative
-registreringslenker og aktive e-postmaler er fortsatt egne åpne kontroller.
+registreringslenker er fortsatt egne åpne kontroller. E-postmalene ble
+kontrollert senere samme dag som beskrevet nedenfor.
 De tidligere lokale testene og9 offentlige ugyldig-parameterkontroller29.11
 er separat evidens; ingen full ny hosted-akseptanse hevdes.
+
+### Brukerlevert HTML fra e-postmalene29.11
+
+Etter å ha funnet igjen Supabase-kontoen åpnet studenten e-postmalene og
+limte inn HTML fra Reset Password og Confirm signup i samtalen. Begge
+inneholder en korrekt lukket lenke med `href="{{ .ConfirmationURL }}"`.
+Recovery-teksten forklarer forespørselen og at uønsket e-post kan ignoreres;
+bekreftelsesmalen forklarer at e-postadressen skal bekreftes for registrering.
+Det er ikke brukt en statisk SiteURL som erstatning for bekreftelseslenken.
+
+Ingen malendring var nødvendig eller utført. Innholdet er brukerlevert fra
+dashboardet, ikke uavhengig hentet med Management API. Kontrollens omfang er
+HTML-innhold og lenkevariabel; emnefelt, avsender og full rendering hos alle
+e-postklienter er ikke kontrollert på nytt. Ingen ny e-post eller passordendring.

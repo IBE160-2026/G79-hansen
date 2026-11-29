@@ -174,16 +174,19 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
 arbeid fra kjente driftsgrenser.9 nye offentlige ugyldig-lenke-kontroller
 bestod uten e-post eller passordendring. Senere29.11 bekreftet studenten
 ekte recovery-mail, ferskt nytt-passord-skjema og avvisning av samme lenke
-etter utlogging. Ubrukt tidsstyrt utløp og aktive maler er ikke kontrollert
-av dette. Testkonto er identifisert; rapporten tas til slutt etter instruksen29.11.
+etter utlogging. Studenten leverte deretter HTML fra begge e-postmalene;
+Reset Password og Confirm signup bruker riktig `{{ .ConfirmationURL }}`.
+Ubrukt tidsstyrt utløp er ikke kontrollert av dette. Testkonto er identifisert;
+rapporten tas til slutt etter instruksen29.11.
 
 - Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.
 - Ekstra syntetisk lysbildeoppsett/PDF-feilflyt og faktisk Chromium-zoom200/400 %
   er kontrollert29.11. Breiere ekte PDF-oppsett og andre nettlesere er ikke
-  bevist. Resterende negative e-postlenke-/malkontroller mot offentlig
-  leverandør gjenstår; lokale feiltester bestod29.11. Innlogget
+  bevist. Resterende negative e-postlenketilfeller mot offentlig leverandør
+  er åpne; lokale feiltester bestod29.11. Begge malenes HTML er kontrollert
+  fra studentens innlimte innhold29.11. Innlogget
   skjermleseropplesning er bevisst utelatt21.11.
 - Slettemeldingen ble ikke observert i brukerprøven, men studenten presiserte
   at den kan ha blitt oversett og ønsket å gå videre.7 lokale kontroller bestod;

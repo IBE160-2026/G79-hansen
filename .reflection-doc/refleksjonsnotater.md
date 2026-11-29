@@ -959,6 +959,21 @@ Se [Auth-notatet](../.docs/implementation-artifacts/auth-setup.md).
 
 **Studentens egen refleksjon:** Ikke innhentet; rapportutkast urørt.
 
+### 29.11.2026 – Kontroll av e-postmalenes HTML
+
+**Hendelse:** Studenten fant igjen Supabase-tilgangen og limte inn HTML fra
+Reset Password og Confirm signup. Agenten hadde ikke direkte maltilgang.
+
+**Kontroll:** Begge lenkene bruker `href="{{ .ConfirmationURL }}"`, i samsvar
+med appens forventede Supabase-flyt. Tekstene beskriver henholdsvis valg av
+nytt passord og bekreftelse av e-postadresse. Ingen malendring var nødvendig.
+
+**Avgrensning:** Brukerlevert HTML, ikke uavhengig Management API-inspeksjon.
+Emnefelt, avsender og alle e-postklienters rendering er ikke prøvd på nytt.
+Ingen e-post, passord-/kontoendring eller endring av rapportutkastet.
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 

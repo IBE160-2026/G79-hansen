@@ -297,8 +297,9 @@ Tidsgrenser var forkortet bare i en egen testserver; fornyelse brukte ekte
 Supabase-tokens med instrumentert lokal utløpsmetadata. Senere ble
 selvregistrering/e-postbekreftelse via HTTPS og vanlig passordinnlogging
 brukerbekreftet 20.11; se [hostingplanen](.docs/implementation-artifacts/hosting-plan-4-1.md).
-Negative bekreftelseslenketester og malinspeksjon står fortsatt åpne før
-endelig Story 2.1-akseptanse.
+Negative bekreftelseslenketester står fortsatt åpne før endelig Story 2.1-akseptanse.
+HTML fra Reset Password og Confirm signup ble levert av studenten og kontrollert
+29.11; begge bruker `{{ .ConfirmationURL }}`. Se [gjeldende leveransestatus](.docs/implementation-artifacts/submission-status-2026-11-29.md).
 
 Serveren leser `AUTH_ENABLED=true`, `APP_ORIGIN`, `SUPABASE_URL` og `SUPABASE_PUBLISHABLE_KEY` fra prosessmiljøet. `.env.example` er kun dokumentasjon og lastes ikke automatisk. Bruk bare publishable/anon-nøkkel, aldri service_role/secret-nøkkel. Lokal HTTP krever også `AUTH_ALLOW_LOOPBACK_HTTP=true` og loopback-adresse. Andre oppsett krever HTTPS. Manglende/ugyldig konfigurasjon stenger autentiseringen uten å påvirke demoen.
 
