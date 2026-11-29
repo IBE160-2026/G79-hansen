@@ -172,9 +172,10 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
 
 [Samlet leveransestatus29.11](submission-status-2026-11-29.md) skiller utført
 arbeid fra kjente driftsgrenser.9 nye offentlige ugyldig-lenke-kontroller
-bestod uten e-post eller passordendring. Ekte ubrukt/utløpt lenke og aktive
-maler er ikke kontrollert av disse. Testadresse er etterspurt; rapporten
-tas til slutt etter studentens instruks29.11.
+bestod uten e-post eller passordendring. Senere29.11 bekreftet studenten
+ekte recovery-mail, ferskt nytt-passord-skjema og avvisning av samme lenke
+etter utlogging. Ubrukt tidsstyrt utløp og aktive maler er ikke kontrollert
+av dette. Testkonto er identifisert; rapporten tas til slutt etter instruksen29.11.
 
 - Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og

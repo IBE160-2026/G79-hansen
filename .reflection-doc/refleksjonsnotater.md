@@ -939,6 +939,26 @@ Se [samlet status](../.docs/implementation-artifacts/submission-status-2026-11-2
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 – Ekte recovery-lenke og gjenbruk etter utlogging
+
+**Studentens valg:** «bruk test adressen ?». Den allerede valgte testkontoen
+ble identifisert entydig som bekreftet, uten å skrive adresse/lenke i Git.
+
+**Brukerbekreftelser:** Mottatt recovery-mail. Første lenke ble avvist i
+privatvindu og i originalvindu. En fersk lenke i originalvindu åpnet
+nytt-passord-skjemaet («ja da kan jeg endre passord»). Etter instruks om
+utlogging uten passordbytte ble den samme nyeste lenken forsøkt igjen;
+studenten bekreftet «ja avvist».
+
+**Avgrensning:** Avvisning av første lenke isolerer ikke nettleserbinding
+fra allerede brukt/utløpt lenke. Ingen request-/tokeninstrumentering av
+denne manuelle prøven. Ingen passordendring ble bedt om eller rapportert.
+Agenten sendte ingen e-post og utførte ingen konto-/passordmutasjon.
+Tidsstyrt utløp, samtidighet og malinnhold er fortsatt separate kontroller.
+Se [Auth-notatet](../.docs/implementation-artifacts/auth-setup.md).
+
+**Studentens egen refleksjon:** Ikke innhentet; rapportutkast urørt.
+
 ## Mal for neste hendelse
 
 

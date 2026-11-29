@@ -817,3 +817,31 @@ appropriate unused authorized links; **do not automatically send emails, create
 accounts, repeat the successful password change or change hosted Auth settings**.
 No private document/storage, HTTPS production deployment, full screen-reader
 acceptance, billing or persistence claim is added. Free/Paris is unchanged.
+
+## 29.11.2026 – Brukerbekreftet gjenopprettingskontroll
+
+Studenten valgte den eksisterende testadressen. En avgrenset lesing av
+Auth-brukere fant nøyaktig én bekreftet konto for det tidligere valgte
+testaliaset. Ingen e-postadresse, passord eller ekte lenke er lagret her.
+
+Studenten gjennomførte følgende i den offentlige appen:
+
+1. Ba om en gjenopprettingslenke og rapporterte mottatt e-post.
+2. Åpnet lenken i et privat Firefox-vindu og rapporterte avvisning som
+   ugyldig/utløpt. Samme første lenke ble også avvist i originalvinduet.
+3. Ba om én fersk lenke i originalvinduet. Den åpnet skjemaet for nytt
+   passord; studenten svarte «ja da kan jeg endre passord».
+4. Ble bedt om å beholde passordet, logge ut av gjenopprettingen og åpne
+   den samme nyeste lenken igjen. Studenten bekreftet «ja avvist».
+
+Dette er brukerbekreftet ekte levering, fersk recovery-visning og avvisning
+ved gjenbruk etter utlogging. Den første lenkens avvisning alene isolerer
+ikke nettleserbinding fra allerede brukt/utløpt lenke. Ingen request- eller
+tokeninstrumentering ble gjort i denne manuelle prøven. Ingen passordendring
+ble bedt om eller rapportert, og agenten utførte ingen passordmutasjon.
+Det tidligere vellykkede passordbyttet15.11 ble ikke bedt gjentatt.
+
+Faktisk tidsstyrt utløp av en ubrukt lenke, samtidige ekte forsøk, negative
+registreringslenker og aktive e-postmaler er fortsatt egne åpne kontroller.
+De tidligere lokale testene og9 offentlige ugyldig-parameterkontroller29.11
+er separat evidens; ingen full ny hosted-akseptanse hevdes.

@@ -32,7 +32,7 @@ til nye obligatoriske funksjoner.
 | Nettutgave | Avhenger av studentens Windows-PC, internett og manuell appstart etter omstart. Sensor kan bruke selvregistrering; nøkkelfri lokal demo er alternativ. Ingen oppetidsgaranti. |
 | PDF | Tekstbaserte PDF-er, høyst40 sider/10 MiB/30 000 uttatte tegn. Windows-isolasjon kreves. Ingen OCR eller tolkning av tabeller/figurer; kompleks leserekkefølge er ikke generelt garantert. Delvis dekning opplyses. |
 | E-post | Bekreftelse/recovery krever samme nettleser/profil innen ti minutter. To globale og to mottakerforsøk per rullerende time deles mellom registrering/recovery, i tillegg til leverandørens ventetid. Ingen grense er nullstilt. |
-| E-postakseptanse | Positive brukerprøver og lokale negative tester finnes. Ekte ubrukt lenke i feil nettleser, faktisk lenkeutløp/replay/overlapp og egne e-postmaler er ikke ferdig kontrollert mot offentlig leverandør. De9 nye HTTP-kontrollene ovenfor lukker ikke disse punktene. |
+| E-postakseptanse | Studenten bekreftet29.11 mottatt recovery-mail, fersk lenke til nytt-passord-skjema og avvisning av samme lenke etter utlogging. Første lenke ble avvist både privat og vanlig; dette isolerer ikke årsaken til avvisningen. Faktisk ubrukt lenkeutløp, samtidighet, negative registreringslenker og aktive maler er fortsatt uprøvd. Ingen passordendring ble bedt om eller rapportert. |
 | Lagring/sletting | Eierkontroller og sletting av nye testfiler har datert evidens. En eldre uavklart filrest og tidligere ustabil bred provider-verifikasjon er fortsatt dokumentert i operatør-/arbeidslogger; fysisk full sletting hevdes ikke. |
 | Backup/gjenoppretting | Manuelt startet kryptert appbackup og isolert import/filkontroll er verifisert. Daglig eksport er ikke valgt. Full plattform-/rolle-/live-gjenoppretting, senere slette-/budsjettavstemming og gjentakbart eksplisitt CA-oppsett gjenstår. Bevar gjeldende tilstand fremfor å erstatte den med gamle kopier. |
 | Brukskontroll | Tastatur, smale visninger og faktisk Chromium-zoom200/400 % er kontrollert. Innlogget skjermleseropplesning er bevisst utelatt etter studentens valg; full WCAG og alle nettlesere/operativsystemer er ikke godkjent. |
@@ -43,9 +43,10 @@ Reservekonto overleveres bare separat privat dersom sensor trenger den.
 
 ## Hva venter på brukeren eller senere arbeid?
 
-For genuine e-postprøver er studenten bedt om adressen til en eksisterende
-egen testkonto. Ingen passord/lenke er bedt delt i chat, og ingen testepost,
-ny konto eller passordendring er utført av agenten i denne oppfølgingen.
+Den eksisterende bekreftede testkontoen er identifisert, og studenten har
+utført [en avgrenset ekte gjenopprettingskontroll](auth-setup.md)29.11.
+Agenten har ikke sendt e-post eller opprettet konto/endret passord. Ingen
+passord eller lenke er bedt delt i chat. Adressen avventes ikke lenger.
 
 Det tilkoblede Supabase-verktøyet kan lese prosjektstatus, men eksponerer
 ikke Auth-malinnhold. Offentlige Auth-innstillinger viser heller ikke malene.
