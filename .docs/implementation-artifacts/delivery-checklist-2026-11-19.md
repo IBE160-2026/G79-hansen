@@ -131,9 +131,12 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
    og fullstendige rapport-/innleveringskrav gjenstår; formativ PRD-tilbakemelding
    erstatter ikke disse.
 2. **README og oppsett:** Gjeldende publisering, e-post og manuell backup er
-   avstemt21.11. Ren kopi/nytt virtuelt miljø og demooppstart er
-   kontrollert på Windows. README har kort oppskrift, portalternativ og tydelig
-   demo/live-skille; tekniske detaljer er sammenleggbare. Eventuell kontroll på
+   avstemt21.11. [Ny leveransekontroll29.11](delivery-check-2026-11-29.md)
+   bestod fra ren versjonert kopi/nytt Python- og Node-miljø:859 Python-tester,
+   1 forventet skip og13 demoscenarier. Oppstart på alternativ port8001,
+   PDF-CLI og fil-/lenkekontroll bestod. README har korrigert PDF-oppskrift,
+   mappeoversikt og lenker til siste tester. Demo/live-skille og
+   sammenleggbare tekniske detaljer er beholdt. Eventuell kontroll på
    en annen maskin er fortsatt egen leveransekontroll, ikke allerede bevist.
 3. **Brukbarhet og gjenværende feil:** Innlogget tastaturflyt og tomtekstfeil
    er brukerbekreftet21.11. [Ny lokal brukskontroll](usability-logged-in-2026-11-21.md)

@@ -30,6 +30,13 @@ brukerbekreftet. Se de daterte rapportene for grenser. Full sluttakseptanse
 er fortsatt åpen. Refleksjonsrapporten
 avventer studenten etter ønsket21.11.
 
+**Oppfølging29.11:** [Sluttkontroll av README/oppstart/filer](delivery-check-2026-11-29.md)
+bestod fra en ny versjonert Windows-kopi med eget Python-/Node-miljø:
+859 Python-tester og13 demoscenarier,1 forventet plattformskip. README er
+rettet for mappeoversikt, siste resultater og PDF-avhengighet/oppskrift.
+Filinventering og begrenset historikkmønsterkontroll bestod; dette er ikke en
+full sikkerhetsaudit. Overordnede rapportkrav og refleksjonsrapport er fortsatt åpne.
+
 Oppgavealternativet beskriver en enkel app som lager sammendrag, flashcards og
 quiz fra PDF/tekst, med begreper og kilde-/sidereferanser. Innlogging kreves hvis
 materiale lagres eller deles. LLM/konfidensialitet, detaljnivå, figurer/tabeller

@@ -899,6 +899,27 @@ Se [datert resultat](../.docs/implementation-artifacts/final-tests-2026-11-29.md
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 – Sluttkontroll av README og ren installasjon
+
+**Studentens valg:** «ok start på 1» om README, oppstart og innleveringsfiler.
+
+**Kontroll:** En ny kopi av versjonerte filer ble installert med eget Python-
+og Node-miljø på samme Windows-PC.859 Python-tester/13 demoscenarier bestod,
+1 forventet plattformskip. Demoen startet uten private miljøfiler på port8001.
+PDF-CLI-oppskriften og lokale dokumentlenker virket. Offentlige `/health` og
+`/account` svarte200; ingen ny innlogging/e-postprøve. Fil-/historikkontroll
+ga0 treff på de avgrensede sterke nøkkelmønstrene, ikke en full sikkerhetsaudit.
+
+**KI-bidrag og retting:** README manglet mappeoversikt og siste testresultater,
+og beskrev `pypdf` som valgfri selv om pakken nå er kjerneavhengighet. Agenten
+rettet disse dokumentasjonsavvikene. Ingen endring av applikasjonskode.
+
+**Begrensning:** Fullstendige rapportkrav ligger ikke i oppgavemappen.
+Refleksjonsrapportutkastet er urørt, og personlige refleksjoner er ikke diktet opp.
+Se [resultatnotatet](../.docs/implementation-artifacts/delivery-check-2026-11-29.md).
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 

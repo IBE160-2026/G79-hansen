@@ -5,7 +5,7 @@ Gruppeprosjekt i **IBE160 Programmering med KI** ved Høgskolen i Molde, høsten
 StudyBuddy gjør kursmateriale om til sammendrag, begreper, flashcards og quiz
 med kildehenvisninger. Prosjektet bruker Python/FastAPI og HTML/CSS/JavaScript.
 
-**Leveransestatus 21.11.2026:** Lokal kjørbarhet, eksisterende kjernefunksjoner og
+**Leveransestatus 29.11.2026:** Lokal kjørbarhet, eksisterende kjernefunksjoner og
 Supabase-lagring prioriteres. Det valgfrie offentlige tillegget ble aktivert
 20.11; mobiltilgang er brukerbekreftet. Manuell kryptert appbackup med isolert
 databaseimport og filkontroll er dokumentert. Videre driftsautomatisering utsettes.
@@ -13,6 +13,10 @@ Utprøvingen gjelder ikke-sensitivt testmateriale. Mål: fungerende kjerne 1.12,
 innleveringsklar applikasjon, README og rapport 8.12, fast innlevering 15.12.2026.
 Se [avtalt avgrensning](.docs/implementation-artifacts/leveranseavgrensning-2026-11-19.md)
 og [senere publisering og åpne kontroller](.docs/implementation-artifacts/hosting-acceptance.md).
+Siste [lokale PDF-, innloggings- og zoomtester](.docs/implementation-artifacts/final-tests-2026-11-29.md)
+bestod 29.11; resultatene skiller syntetiske tjenester fra tidligere ekte brukerprøver.
+[Ren installasjon og leveransekontroll29.11](.docs/implementation-artifacts/delivery-check-2026-11-29.md)
+bestod med 859 Python-tester og 13 demoscenarier i nettleser på samme Windows-PC.
 
 ## Til sensor – innlevering via GitHub
 
@@ -140,10 +144,12 @@ Etter demoen ovenfor kan utviklingsprosessen følges i denne rekkefølgen:
    dokumenterer studentens bekreftelser fra kildevisning til lagring, gjenåpning,
    fremdrift, sletting av nytt testmateriale og utlogging, med ett modellkall.
    [Narrator-kontrollen](.docs/implementation-artifacts/screen-reader-check-2026-11-19.md)
-   gjelder den faste demoen. Disse avgrensede kontrollene dekker ikke full
-   PDF-/feilflyt, tilgjengelighet eller fysisk filretensjon. Testkommandoene står
-   under **Verifisering** i de tekniske detaljene nedenfor; resultatene er datert
-   evidens, ikke en ny test av siste innleveringsversjon.
+   gjelder den faste demoen. [PDF-prøven21.11](.docs/implementation-artifacts/pdf-acceptance-2026-11-21.md)
+   og [lokale tester29.11](.docs/implementation-artifacts/final-tests-2026-11-29.md)
+   viser videre PDF-/feilkontroll og faktisk nettleserzoom200/400 %.
+   Full tilgjengelighets- eller fysisk filretensjonsakseptanse hevdes ikke.
+   Testkommandoene står under **Verifisering** nedenfor; hvert resultatnotat
+   oppgir dato, versjon og hva som faktisk ble kontrollert.
 
 Videre dokumentasjon:
 
@@ -151,6 +157,24 @@ Videre dokumentasjon:
 - [Leveransen mot sensorveiledningens sju kriterier](.docs/implementation-artifacts/sensor-guidance-check-2026-11-19.md)
 - [Refleksjonsnotater som grunnlag for studentens rapport](.reflection-doc/refleksjonsnotater.md)
 - [Krav og avgrensning](.docs/planning-artifacts/prds/prd-G79-hansen-2026-09-26/prd.md)
+
+## Finn frem i prosjektet
+
+| Mappe/fil | Innhold |
+| --- | --- |
+| `app/api/` | HTTP-ruter for demo, innlogging, materiale, generering og lagrede dokumenter. |
+| `app/contracts/` | Datamodeller og validering av API-innhold. |
+| `app/services/` og `app/adapters/` | Validering og arbeidsflyt, med adaptere mot modell, database og fillagring. |
+| `app/static/` | HTML, CSS og JavaScript for demo, konto og eget materiale. |
+| `tests/` | Python- og nettlesertester med syntetiske testdata og tjenester. |
+| `scripts/` og `supabase/` | Oppstart, PDF-verktøy og driftsskript, samt databaseendringer og tilgangstester. |
+| `.docs/` | Krav, arkitektur, beslutninger og daterte kontrollresultater. |
+| `.logs/`, `.reflection-doc/` og `_bmad/` | Arbeidslogger, refleksjonsgrunnlag og rammeverket brukt i utviklingsprosessen. |
+| `.env.example`, `.env.hosted.example` | Konfigurasjonseksempler uten ekte innloggingsopplysninger. |
+
+Se [arkitekturforklaringen](.docs/planning-artifacts/architecture/architecture-G79-hansen-2026-11-01/architecture-explained.md)
+for hvordan delene samarbeider. Lokale miljøer, private tilstandsfiler og
+rå testresultater holdes utenfor Git med `.gitignore`.
 
 <details>
 <summary>Teknisk dokumentasjon, valgfritt live-oppsett og tidligere kontrollresultater</summary>
@@ -334,7 +358,7 @@ Focused offline checks: `uv run --locked pytest -q tests/test_email_admission.py
 API-/kontrakttester bruker den låste utviklingsgruppen som `uv sync --locked` installerer:
 
 ```powershell
-uv run pytest
+uv run --locked --no-env-file pytest
 git diff --check
 ```
 
@@ -353,23 +377,24 @@ Kontotestene bruker en virkelig nettleser og en lokal server med en adapter som 
 
 Nettlesertestene dekker alle fire deler, kildevisning, separate posisjoner og svar, tastatur/fokus, antall genereringskall, duplikatvern, reset med et forsinket svar som ignorerer kansellering, feil ved første innlasting, semantisk ugyldige svar og eksplisitt retry. Både innlasting og generering har et tidsavbrudd på 15 sekunder som testes med reell ventetid. De kontrollerer horisontal overløp ved 320/390/480 piksler og 200 % layoutzoom og legger skjermbilder i den ignorerte mappen `test-results/`. Dette er automatiserte nettlesersjekker; en full manuell skjermleser- og WCAG-vurdering er ikke gjennomført.
 
-## Lokalt PDF-eksperiment (Story 1.2)
+## PDF-uttak på Windows (fra Story 1.2)
 
-PDF-proben krever Windows med tilgjengelig Job Object-isolasjon. Installer den valgfrie,
-låste eksperimentgruppen og kjør fra repoets rot:
+PDF-proben krever Windows med tilgjengelig Job Object-isolasjon. `pypdf` er
+nå en låst kjerneavhengighet; vanlig `uv sync --locked` installerer den.
+Kjør fra repoets rot:
 
 ```powershell
-uv sync --locked --group pdf-experiment
-uv run --group pdf-experiment pytest
-uv run --group pdf-experiment python scripts/pdf_probe.py --help
+uv sync --locked
+uv run --locked --no-env-file pytest tests/test_pdf_probe.py -q
+uv run --locked --no-env-file python scripts/pdf_probe.py --help
 ```
 
 Lag en syntetisk PDF i den ignorerte testmappen og prøv CLI-en:
 
 ```powershell
 New-Item -ItemType Directory -Force test-results | Out-Null
-uv run --group pdf-experiment python tests/pdf_fixtures.py test-results/synthetic.pdf
-uv run --group pdf-experiment python scripts/pdf_probe.py test-results/synthetic.pdf
+uv run --locked --no-env-file python tests/pdf_fixtures.py test-results/synthetic.pdf
+uv run --locked --no-env-file python scripts/pdf_probe.py test-results/synthetic.pdf
 ```
 
 JSON viser status, antall, opprinnelige sidenumre, dekningsvarsel og ressursmålinger.
@@ -382,8 +407,8 @@ Grensene er 40 fysiske sider, 30 000 Unicode-kodepunkter etter normalisering av
 linjeskift, 10 MiB input, 10 sekunder arbeidertid og 512 MiB forpliktet arbeiderminne.
 Overskridelser avvises uten avkorting eller delvis aksept. Manglende minneisolasjon
 gir `isolation_unavailable`; Linux/macOS støttes foreløpig ikke. Eksperimenttestene
-er valgfrie og hoppes over hvis gruppen ikke er installert; `uv run pytest` fortsetter
-å kjøre demoens tester.
+kjøres sammen med de øvrige Python-testene. Kontroller som krever Windows,
+hoppes over på andre operativsystemer; den nøkkelfrie demoen er separat fra PDF-uttaket.
 
 Se [målerapport og begrensninger](.docs/implementation-artifacts/pdf-experiment.md).
 Bare syntetiske PDF-er er testet. Ingen OCR eller tolkning av bilder/tabeller inngår,
