@@ -1,10 +1,28 @@
 # StudyBuddy – tilgang og kort prøve for sensor
 
-Oppdatert21.11.2026. Skoleutgave av G79-hansen i IBE160.
+Oppdatert29.11.2026. Skoleutgave av G79-hansen i IBE160.
 
 Leveransen skjer via GitHub. Start i [README](../../README.md) for kode,
 lokal kjøring og prosessdokumentasjon. Nettappen har egen selvregistrering;
 sensor kan opprette sin egen konto uten innloggingsopplysninger fra repoet.
+
+## Leveransepakken
+
+- **Repo:** [IBE160-2026/G79-hansen](https://github.com/IBE160-2026/G79-hansen),
+  med applikasjon, låste avhengigheter, konfigurasjonseksempler og tester.
+- **Inngang:** [README](../../README.md) inneholder installasjon, lokal demo,
+  nettapp og leserute fra krav til kode og kontrollresultater.
+- **Prosess og kvalitet:** `.docs/`, `.logs/` og faktiske refleksjonsnotater
+  dokumenterer planlegging, KI-bruk, beslutninger, tester og begrensninger.
+- **Refleksjonsrapport:** Ferdigstilles til slutt. Det versjonerte utkastet
+  er merket som utkast og er ikke en ferdig innleveringsrapport.
+
+Dette følger det tilgjengelige kravgrunnlaget, studentens valg om GitHub-
+levering og [kravavstemmingen](sensor-guidance-check-2026-11-19.md).
+Del1-veiledningen beskriver kloning av kursrepoet og vurdering av siste commit
+før fristen. Studentens oppgitte fristdato er15.12.2026; klokkeslett og
+fullstendige rapport-/vedleggsformater er ikke bekreftet i de tilgjengelige
+filene. Ingen ekstra leveranseformat er lagt til som et antatt krav.
 
 ## Åpne appen
 
@@ -59,3 +77,29 @@ GitHub-innleveringen. Hvis reservekonto trengs, overleverer studenten dens
 innloggingsopplysninger separat i en privat kanal. Disse legges ikke i README,
 repoet, GitHub-issues eller andre repo-vedlegg. Denne veiledningen inneholder
 ingen passord; ingen melding er sendt til sensor som del av klargjøringen.
+
+## Studentens praktiske oppfølging ved vurdering
+
+1. Sørg for at den avtalte versjonen ligger på GitHub før innleveringsfristen.
+   README er sensorens første inngang; prosesshistorikken beholdes.
+2. Hold PC-en tilkoblet strøm og internett, med nettappen kjørende, når sensor
+   skal prøve nettutgaven. Sørg for at hvilemodus ikke avbryter denne perioden.
+   Etter omstart må appen startes med den dokumenterte driftsoppskriften.
+3. Selvregistrering er hovedveien. Dersom e-postgrensen eller levering stopper
+   registrering, kan den allerede valgte reservekontoen overleveres separat
+   privat ved behov. Sensor trenger en vanlig appkonto.
+4. Ved driftsavbrudd kan sensor følge den nøkkelfrie demooppskriften i README
+   og lese daterte resultater for den fulle innloggede funksjonaliteten.
+
+**Lest kontroll29.11 kl.22:20:** Offentlig `/health`, `/account` og `/workspace`
+svarte200 med vanlig HTTPS-validering. Anonym Auth-status viste tilgjengelig
+innlogging, ingen innlogget bruker og `no-store`; backend lyttet bare på
+loopback8000. Ingen nye kontoer/e-poster eller driftsendringer i denne kontrollen.
+Dette er en kontroll fra studentens PC. Tidligere fysisk mobilnettprøve er
+brukerbekreftet; sensorens egen GitHub-/appkonto og fremtidige vurderingstidspunkt
+er ikke uavhengig prøvd. Ingen privat overlevering eller kontakt med sensor er utført.
+
+Separat lesekontroll29.11 viste HTTPS/Funnel aktiv på10000. Gjeldende
+hvilemodus ved inaktivitet var avslått på strøm og15 minutter på batteri.
+PC-en må derfor holdes tilkoblet strøm og tilgjengelig ved vurderingen.
+Disse innstillingene ble bare lest, ikke endret.

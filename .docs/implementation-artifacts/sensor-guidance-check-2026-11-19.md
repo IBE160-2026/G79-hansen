@@ -2,6 +2,14 @@
 
 ## Kilder og avgrensning
 
+**Avklaring29.11:** Studenten presiserte at alt tilgjengelig kravmateriale
+allerede er lastet opp. Oppgave-mappen ble kontrollert på nytt: emnebeskrivelse,
+del1-sensorveiledning, oppgavebildet og Context engineering-PDF. Vi bruker
+disse sammen med faglærertilbakemeldinger og tidligere avtalte omfangsvalg.
+Kravgrunnlaget for applikasjon/GitHub er avstemt; flere kravfiler etterspørres
+ikke som forutsetning for dette arbeidet. Uoppgitte rapport-/vedleggsformater
+beholdes som uavklart rapportarbeid til slutt, uten å dikte opp nye krav.
+
 Studenten viste til `C:\IBE160\Oppgave`. Mappen inneholdt:
 
 - `Sensorveiledning IBE160 - Del 1 applikasjon og prosess.pdf`, s.1–7.
@@ -87,7 +95,9 @@ ikke en påstand om at alle kriterier er ferdig oppfylt.
    er brukerbekreftet og reservekonto valgt; privat kontooverlevering gjenstår.
 3. Studentens egne refleksjoner og studentinfo, og avklaring av overordnet
    veiledning/del2/innleveringsformat før rapporten sluttføres.
-4. Samlet sjekk av aktuell kode, README, tester og repo før arbeidsmålet8.12.
-   Innleveringsfristen15.12.2026 er studentens bekreftede frist.
+4. Samlet kode-/README-/test-/filkontroll29.11 er dokumentert. Den konkrete
+   [leveransepakken og sensorens tilgangsvei](assessor-access.md) er klargjort
+   med GitHub, selvregistrering, privat reserve ved behov og lokal demo.
+   Innleveringsfristen15.12.2026 er studentens bekreftede dato.
 
 Ingen ny funksjon, offentlig lenke eller utvidet drift følger av denne avstemmingen.

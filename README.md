@@ -27,6 +27,7 @@ Dette repoet er inngangen til kode, kjøreoppskrift og prosessdokumentasjon.
 og bruk **Opprett konto** med din egen e-postadresse. Ingen API-nøkkel eller
 prosjektadministratortilgang trengs for å prøve den konfigurerte nettutgaven.
 Følg [den korte sensorveiledningen](.docs/implementation-artifacts/assessor-access.md).
+Den samler leveransepakken og studentens praktiske oppfølging av sensortilgangen.
 
 Hvis nettutgaven er utilgjengelig, kjør den nøkkelfrie demoen nedenfor.
 [Leseruten for sensor](#leserute-for-sensor) viser veien fra krav og beslutninger

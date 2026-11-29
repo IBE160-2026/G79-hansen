@@ -1013,6 +1013,32 @@ Ingen endring av produksjonsklokken eller rapportutkastet.
 
 **Studentens egen refleksjon:** Ikke innhentet.
 
+### 29.11.2026 – Leveringsmåte og sensortilgang avklart mot tilgjengelige krav
+
+**Studentens presisering:** «da gjør vi det, jeg har lastet opp det jeg har av krav».
+
+**Handling:** Kravmappen ble kontrollert på nytt. Emnebeskrivelse,
+del1-veiledning, oppgavebilde og Context engineering-PDF er tilgjengelig.
+Agenten brukte dette grunnlaget og tidligere faglærertilbakemeldinger til å
+avstemme kursrepo/GitHub, README, kode/tester og prosessdokumentasjon.
+Ingen flere kravfiler ble gjort til en forutsetning for kodeleveransen.
+
+**Kontroll:** Offentlig health/account/workspace svarte200 kl.22:20;
+anonym Auth var tilgjengelig/ikke innlogget/no-store. Backend var bare
+loopback. Ingen nye e-poster, kontoer eller driftsendringer. Sensorveiledningen
+samler pakke, selvregistrering, privat reserve ved behov og lokal demo.
+
+**Avgrensning:** Fremtidig oppetid og sensorens egen konto er ikke prøvd.
+Uoppgitte rapport-/vedleggsformater er fortsatt uavklart og tas til slutt.
+Ingen privat kontooverlevering eller melding til sensor er sendt.
+Rapportutkastet er urørt.
+
+Lesekontroll av drift viste HTTPS/Funnel aktiv på10000 og automatisk
+hvilemodus ved inaktivitet avslått på strøm/15min på batteri. Ingen innstilling
+ble endret; sensorveiledningen forklarer behovet for strømtilkoblet PC.
+
+**Studentens egen refleksjon:** Ikke innhentet.
+
 ## Mal for neste hendelse
 
 

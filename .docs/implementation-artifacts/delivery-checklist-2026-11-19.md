@@ -126,10 +126,12 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
 
 ## Neste konkrete leveransearbeid
 
-1. **Oppgavekrav:** Del1-veiledning og oppgavealternativ er sammenholdt med
-   leveransen; følg den korte restlisten i kravoversikten. Overordnet veiledning
-   og fullstendige rapport-/innleveringskrav gjenstår; formativ PRD-tilbakemelding
-   erstatter ikke disse.
+1. **Oppgavekrav og levering:** Alt kravmaterialet studenten har tilgjengelig
+   er nå brukt og avstemt29.11. [Leveransepakken og sensortilgangen](assessor-access.md)
+   er klargjort for kursrepo/GitHub, README, kode/tester og prosessgrunnlag.
+   Ingen nye kravfiler etterspørres for applikasjonen. Uoppgitte formater og
+   vedleggskrav til rapporten tas til slutt; de behandles ikke som bekreftede
+   krav fra del1-veiledningen eller den formative tilbakemeldingen.
 2. **README og oppsett:** Gjeldende publisering, e-post og manuell backup er
    avstemt21.11. [Ny leveransekontroll29.11](delivery-check-2026-11-29.md)
    bestod fra ren versjonert kopi/nytt Python- og Node-miljø:859 Python-tester,
@@ -186,7 +188,8 @@ venting ble senere kontrollert med egen offentlig lenkeprøve kl.22:14:660
 sekunder før åpning, deretter avvisning uten tilgang. Ingen code-callback
 ble observert; årsaken til tokenavvisningen er ikke isolert. Se Auth-notatet.
 
-- Privat overlevering av reservekonto til sensor. Praktisk listekontroll mellom
+- Privat overlevering av reservekonto til sensor ved behov; selvregistrering
+  er hovedveien og konkret tilgangsveiledning er klargjort29.11. Praktisk listekontroll mellom
   ulike kontoer, toveis fysisk fremdrift, uavhengig utlogging og
   ny innlogging/gjenåpning etter appomstart er brukerbekreftet21.11.
 - Ekstra syntetisk lysbildeoppsett/PDF-feilflyt og faktisk Chromium-zoom200/400 %

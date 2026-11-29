@@ -67,7 +67,13 @@ Standardmalene i [leverandørdokumentasjonen](https://supabase.com/docs/guides/a
 er kun sammenligningsgrunnlag.
 
 Refleksjonsrapport og endelig avklaring av fullstendige rapport-/vedleggskrav
-tas til slutt etter studentens instruks. Rapportutkastet er urørt.
+tas til slutt etter studentens instruks. Studenten presiserte at alt
+tilgjengelig kravmateriale er lastet opp; applikasjon/GitHub er avstemt mot
+dette. [Leveransepakken og sensorens tilgangsvei](assessor-access.md) er
+klargjort. Ingen nye kravfiler etterspørres for kodeleveransen.
+Offentlig tilgjengelighet ble lest kontrollert29.11 kl.22:20. Nettappen
+krever fortsatt at PC/app/internett er tilgjengelig ved vurdering.
+Rapportutkastet er urørt.
 Siste felles status følger [leveransesjekklisten](delivery-checklist-2026-11-19.md).
 
 Råresultater for offentlig avvisning og lesing av Auth-flagg ligger lokalt
