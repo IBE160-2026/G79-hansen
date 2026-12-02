@@ -1,6 +1,6 @@
 # StudyBuddy – tilgang og kort prøve for sensor
 
-Oppdatert29.11.2026. Skoleutgave av G79-hansen i IBE160.
+Oppdatert02.12.2026 (rapportstatus). Skoleutgave av G79-hansen i IBE160.
 
 Leveransen skjer via GitHub. Start i [README](../../README.md) for kode,
 lokal kjøring og prosessdokumentasjon. Nettappen har egen selvregistrering;
@@ -14,8 +14,9 @@ sensor kan opprette sin egen konto uten innloggingsopplysninger fra repoet.
   nettapp og leserute fra krav til kode og kontrollresultater.
 - **Prosess og kvalitet:** `.docs/`, `.logs/` og faktiske refleksjonsnotater
   dokumenterer planlegging, KI-bruk, beslutninger, tester og begrensninger.
-- **Refleksjonsrapport:** Ferdigstilles til slutt. Det versjonerte utkastet
-  er merket som utkast og er ikke en ferdig innleveringsrapport.
+- **Refleksjonsrapport:** [Ferdig rapport](../../.reflection-doc/refleksjonsrapport.md),
+  gjennomlest og godkjent av studenten 02.12.2026. KI-støtte og prosjektgrunnlagets
+  dato er oppgitt i rapporten.
 
 Dette følger det tilgjengelige kravgrunnlaget, studentens valg om GitHub-
 levering og [kravavstemmingen](sensor-guidance-check-2026-11-19.md).

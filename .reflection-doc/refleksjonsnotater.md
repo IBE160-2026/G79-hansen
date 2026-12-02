@@ -1149,6 +1149,17 @@ Oppdatert prosjektbeskrivelse tar med faktisk publisering og daterte
 sluttkontroller, med fortsatt åpne tekniske begrensninger. Studentens
 gjennomlesing av hele utkastet gjenstår; teksten er ikke endelig godkjent.
 
+### 02.12.2026 – Studenten godkjente rapporten etter gjennomlesing
+
+Studenten meldte «har gjort punkt 1» om gjennomlesingen. På spørsmålet
+«Har du noen rettelser etter gjennomlesingen, eller stemmer teksten med
+erfaringene dine slik den står?» svarte studenten «synes den ser fin ut».
+Rapporten er derfor ferdigstilt som [refleksjonsrapport.md](refleksjonsrapport.md).
+Utkastmerking og ventende godkjenning er erstattet med faktisk status og dato;
+ingen nye personlige erfaringer eller tekniske testresultater er lagt til.
+KI-bidraget og prosjektgrunnlaget frem til29.11 er fortsatt oppgitt.
+README, sensorveiledning og leveransestatus peker til den godkjente rapporten.
+
 ## Mal for neste hendelse
 
 

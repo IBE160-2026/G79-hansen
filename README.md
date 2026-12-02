@@ -5,7 +5,7 @@ Gruppeprosjekt i **IBE160 Programmering med KI** ved Høgskolen i Molde, høsten
 StudyBuddy gjør kursmateriale om til sammendrag, begreper, flashcards og quiz
 med kildehenvisninger. Prosjektet bruker Python/FastAPI og HTML/CSS/JavaScript.
 
-**Leveransestatus 29.11.2026:** Lokal kjørbarhet, eksisterende kjernefunksjoner og
+**Leveransestatus 02.12.2026:** Lokal kjørbarhet, eksisterende kjernefunksjoner og
 Supabase-lagring prioriteres. Det valgfrie offentlige tillegget ble aktivert
 20.11; mobiltilgang er brukerbekreftet. Manuell kryptert appbackup med isolert
 databaseimport og filkontroll er dokumentert. Videre driftsautomatisering utsettes.
@@ -33,7 +33,9 @@ Hvis nettutgaven er utilgjengelig, kjør den nøkkelfrie demoen nedenfor.
 [Leseruten for sensor](#leserute-for-sensor) viser veien fra krav og beslutninger
 til kode, tester og daterte kontrollresultater. Innloggingsopplysninger til
 eventuell reservekonto overleveres separat i en privat kanal ved behov.
-Refleksjonsrapporten er fortsatt et arbeidsutkast og ferdigstilles senere.
+[Refleksjonsrapporten](.reflection-doc/refleksjonsrapport.md) er gjennomlest og
+godkjent av studenten 02.12.2026. Rapporten beskriver KI-bidrag og egne erfaringer;
+det daterte prosjekt-/testgrunnlaget gjelder frem til 29.11.
 
 ## Start demoen uten nøkler
 

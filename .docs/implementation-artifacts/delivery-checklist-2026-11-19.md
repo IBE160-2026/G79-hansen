@@ -163,12 +163,13 @@ se [publisering og kontrollgrenser](hosting-acceptance.md) og
    kontrollen dekker avgrenset tastatur/feilflyt, ikke alle hjelpemiddel- og
    nettlesergrenser. Oppsummer resterende
    live-innloggings-/PDF-/slettebegrensninger ærlig.
-4. **Rapport og levering:** Fyll rapporten med studentens egne vurderinger, og
-   bruk refleksjonsnotatene som faktagrunnlag. Sjekk kilder, oppstartsoppskrift,
-   hemmeligheter/testdata og nødvendige innleveringsfiler i en samlet gjennomgang
-   før8.12. Et [fakta-/arbeidsutkast](../../.reflection-doc/refleksjonsrapport-utkast.md)
-   er laget19.11, med egne refleksjoner/korrekt studentinfo og sluttkontroll
-   fortsatt åpne. Ingen nye funksjoner etter1.12.
+4. **Rapport og levering:** [Refleksjonsrapporten](../../.reflection-doc/refleksjonsrapport.md)
+   er ferdigstilt etter studentens gjennomlesing og godkjenning02.12.
+   Intervjusvar og prosjektfakta er bevart i refleksjonsnotatene. Oppstart,
+   README og leveransefiler ble kontrollert29.11; rapportlenker og
+   dokumentasjonsendringer kontrolleres ved ferdigstilling. Praktisk
+   innlevering og sensortilgang følger sensorveiledningen. Ingen nye
+   funksjoner etter1.12.
 
 ## Åpent og utsatt arbeid
 
@@ -178,8 +179,8 @@ bestod uten e-post eller passordendring. Senere29.11 bekreftet studenten
 ekte recovery-mail, ferskt nytt-passord-skjema og avvisning av samme lenke
 etter utlogging. Studenten leverte deretter HTML fra begge e-postmalene;
 Reset Password og Confirm signup bruker riktig `{{ .ConfirmationURL }}`.
-Ubrukt tidsstyrt utløp er ikke kontrollert av dette. Testkonto er identifisert;
-rapporten tas til slutt etter instruksen29.11.
+Ubrukt tidsstyrt utløp er ikke kontrollert av dette. Testkonto er identifisert.
+Rapporten er senere ferdigstilt og godkjent02.12, uten å endre disse testresultatene.
 
 Senere29.11 bestod9 målrettede scenarier i `tests/browser-auth-links.cjs`:
 feil nettleser, gjenbruk, overlapp/samtidighet og grensen599/600 sekunder.
@@ -205,8 +206,8 @@ ble observert; årsaken til tokenavvisningen er ikke isolert. Se Auth-notatet.
   plattform-/rolle-/live-restore med avstemming av senere slettinger/budsjett.
 - Videre driftsautomatisering er utsatt; manuell backup er valgt. Automatisk
   daglig eksport er ikke installert. Sjudagers arkivrotasjon er installert.
-- Refleksjonsrapporten avventer studentens videre arbeid etter ønsket21.11;
-  fullstendige rapport-/innleveringskrav og samlet leveransekontroll gjenstår.
+- Praktisk innlevering og tilgjengelig nettapp ved vurdering følger sensorveiledningen.
+  Refleksjonsrapporten er ferdigstilt02.12. Ingen nye rapport-/vedleggskrav er antatt.
 
 Godkjent offentlig skoleutprøving gjelder ikke-sensitivt testmateriale.
 Full sikkerhets-/produksjonsakseptanse for reelle private data hevdes ikke.

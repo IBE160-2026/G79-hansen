@@ -66,12 +66,12 @@ lagret konfigurasjon. Ingen malendring var nødvendig eller ble utført.
 Standardmalene i [leverandørdokumentasjonen](https://supabase.com/docs/guides/auth/auth-email-templates)
 er kun sammenligningsgrunnlag.
 
-Refleksjonsrapporten er nå samlet i et første sammenhengende
-[utkast](../../.reflection-doc/refleksjonsrapport-utkast.md) basert på
-studentens intervjusvar29.11. Personlige erfaringer, KI-støttet drøfting og
-prosjektfakta er skilt. Studentens gjennomlesing og endelige godkjenning
-gjenstår; lokal rapportmal er brukt uten å gjøre den til et bekreftet
-fullstendig formkrav. Studenten presiserte at alt
+**Rapportoppdatering02.12:** [Refleksjonsrapporten](../../.reflection-doc/refleksjonsrapport.md)
+er ferdigstilt etter studentens gjennomlesing og svar «synes den ser fin ut».
+Den bygger på intervjusvar og dokumenterte prosjektfakta frem til29.11.
+Personlige erfaringer, KI-støttet drøfting og prosjektfakta er skilt.
+Lokal rapportmal er brukt uten å gjøre den til et bekreftet fullstendig
+formkrav. Studenten presiserte at alt
 tilgjengelig kravmateriale er lastet opp; applikasjon/GitHub er avstemt mot
 dette. [Leveransepakken og sensorens tilgangsvei](assessor-access.md) er
 klargjort. Ingen nye kravfiler etterspørres for kodeleveransen.
