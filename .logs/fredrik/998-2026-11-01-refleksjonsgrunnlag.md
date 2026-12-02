@@ -75,3 +75,19 @@ Første sammenhengende utkast på omtrent3 200 ord i `.reflection-doc/refleksjon
 
 ### Åpne punkter
 - Studenten må lese gjennom utkastet og korrigere/godkjenne språk, erfaringer og vurderinger før rapporten ferdigstilles. Videreføres i eksisterende skoleleveransepunkt i issues.md.
+
+## 2026-12-02 kl. 19:59 — Fredrik
+
+### Oppgave
+Ferdigstille refleksjonsrapporten etter studentens gjennomlesing og godkjenning: «synes den ser fin ut». Videreføre tidligere avtalt GitHub-levering.
+
+### Plan
+- Erstatte utkaststatus med faktisk godkjenning og dato, og bevare KI-åpenhet.
+- Gi rapporten tydelig filnavn og oppdatere sensorens innganger.
+- Kontrollere dokumentlenker/whitespace, committe og laste opp.
+
+### Resultat
+Ferdig rapport i `.reflection-doc/refleksjonsrapport.md`, omtrent3 200 ord. Tidligere utkastfil er en kort viderelenke slik at historiske lenker fortsatt virker. Rapportens prosjekt-/testgrunnlag er fortsatt datert29.11; godkjenning/ferdigstilling er02.12. Ingen nye personlige erfaringer eller testresultater er oppfunnet. README, sensorveiledning, leveransestatus, sjekkliste og refleksjonsnotater er oppdatert.183 lokale lenker og git diff --check bestod. Ingen funksjonstester kjørt for rene dokumentendringer. Commit1859c54e0dd09b29eaed18d7c7a467ca4e43487e og de to tidligere lokale rapportcommitene er pushet til origin/main,0498807→1859c54; arbeidsmappe var ren/synkronisert etter push. Rapportgodkjenning er lukket i issues.md, og eksisterende skoleleveransepunkt er oppdatert uten å lukke tekniske begrensninger.
+
+### Åpne punkter
+- Praktisk innlevering innen15.12.2026 og tilgjengelig nettapp når sensor prøver den, med lokal demo som alternativ. Videreføres i eksisterende skoleleveransepunkt i issues.md. Kjente tekniske begrensninger består i sine eksisterende punkter.
